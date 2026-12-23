@@ -1,16 +1,685 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-23T22:17:05+08:00",
-  "last_checked_at": "2026-12-23T22:17:05+08:00",
+  "updated_at": "2026-12-23T22:26:26+08:00",
+  "last_checked_at": "2026-12-23T22:26:26+08:00",
   "next_check_at": "2026-12-24T09:00:00+08:00",
-  "edition": "试运行",
+  "edition": "试吃批 01",
   "channels": [
     {
       "id": "memes",
-      "name": "网络热梗",
-      "updated_at": "2026-12-23T22:17:05+08:00",
-      "items": []
+      "name": "林少帅 · 试吃批",
+      "updated_at": "2026-12-23T22:26:26+08:00",
+      "items": [
+        {
+          "id": "7722434500433691003",
+          "title": "如何速成一位满分男教程",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "林少帅解说 · 12月23日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "把火影忍者、MyGO 和一堆抽象桥段塞进“满分男速成教程”，每一条建议都在让人越来越离谱。",
+          "origin": "林少帅解说 12 月 23 日的抽象二创：用一本正经的“教程”把二次元角色、火影忍者和猎奇操作混在一起。",
+          "usage": "评论区自嘲：“我离满分男就差这节了”；遇到离谱操作也可以说“满分男教程又更新了”。",
+          "why": "“教程”的正经腔配完全不靠谱的内容，越学越抽象。",
+          "confidence": "high",
+          "tags": [
+            "抽象",
+            "二次元",
+            "火影忍者",
+            "MyGO",
+            "猎奇"
+          ],
+          "aliases": [
+            "满分男教程"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7722434500433691003"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7722338742913162341",
+          "title": "甘肃人上炕",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "林少帅解说 · 12月23日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "甘肃口音的“上炕”被剪成月末黑马宣言——“甘肃人上炕”恐成偷榜国服大赢家。",
+          "origin": "近期抖音抽象区流行的地域口音/情景模仿“甘肃人上炕”；林少帅用“偷榜国服大赢家”的解说腔把它重新包装。",
+          "usage": "看到西北口音、冬天上炕的画面，评论区接“甘肃人上炕”“快上炕”。",
+          "why": "土味口音撞上“国服大赢家”的宏大叙事，越正经越好笑。",
+          "confidence": "high",
+          "tags": [
+            "甘肃人上炕",
+            "东北",
+            "甘肃",
+            "抽象",
+            "真实还原"
+          ],
+          "aliases": [
+            "甘肃上炕",
+            "上炕"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7722338742913162341"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7721679947659944826",
+          "title": "摇到这个的就给你这个",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "林少帅解说 · 12月21日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "把 MyGO 高松灯、棍母、孙笑川丢进随机奖池：摇到哪个，这个视频就归哪个抽象阵营。",
+          "origin": "林少帅解说的 MyGO/抽象主播混合整活，用“摇到就给”的随机规则做选择题。",
+          "usage": "评论区接“摇到高松灯了，我认”；也可以拿来做朋友间的抽象抽签。",
+          "why": "二次元美少女和抽象男网红同池，抽出来的结果永远让人意想不到。",
+          "confidence": "high",
+          "tags": [
+            "MyGO",
+            "高松灯",
+            "bangdream",
+            "棍母",
+            "孙笑川"
+          ],
+          "aliases": [
+            "摇到这个"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7721679947659944826"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7721333001733646265",
+          "title": "FX战士久留美圆满完结",
+          "status": "fresh",
+          "first_seen": "2026-12-20",
+          "first_seen_text": "林少帅解说 · 12月20日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "《FX战士久留美》完结：四个炒汇女孩命运多舛，林少帅总结成一句“圆满完结”。",
+          "origin": "动画/漫画《FX战士久留美》完结后，林少帅解说做的观后感。",
+          "usage": "看完动画在评论区接“四个女孩赚了吗/亏了吗”。",
+          "why": "把炒外汇的血泪史包装成青春伤痛文学，越看越好笑。",
+          "confidence": "high",
+          "tags": [
+            "FX战士久留美",
+            "久留美",
+            "动漫",
+            "人生感悟"
+          ],
+          "aliases": [
+            "久留美"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7721333001733646265"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7720957877725047226",
+          "title": "光速锐评MyGO Mujica十人新常服",
+          "status": "fresh",
+          "first_seen": "2026-12-19",
+          "first_seen_text": "林少帅解说 · 12月19日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "MyGO!!!!! 和 Ave Mujica 十个人的新常服被光速锐评：演出服太“雷霆”了，不想评价。",
+          "origin": "MyGO/Mujica 新常服公开后，林少帅解说的吐槽视频，粉丝在评论区一起审判穿搭。",
+          "usage": "看到离谱穿搭，评论一句“太雷霆了，不想评价”。",
+          "why": "粉丝对自家角色新衣服的崩溃，配上“雷霆”这个抽象形容词，又气又好笑。",
+          "confidence": "high",
+          "tags": [
+            "穿搭",
+            "MyGO",
+            "Ave Mujica",
+            "bangdream",
+            "千早爱音"
+          ],
+          "aliases": [
+            "太雷霆了",
+            "新常服"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7720957877725047226"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7720575160831639417",
+          "title": "mygo mujica 主 PV 预告和观后感",
+          "status": "fresh",
+          "first_seen": "2026-12-18",
+          "first_seen_text": "林少帅解说 · 12月18日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "MyGO 和 Ave Mujica 新主 PV 来了，林少帅边看边吐槽：预告信息量很大，表情很复杂。",
+          "origin": "林少帅对 MyGO/Mujica 主 PV 的截图式观后感，二次元圈跟评。",
+          "usage": "等新番时在评论区发“先看 PV 解馋/又开始发病了”。",
+          "why": "粉丝等新内容的焦急和过度解读，每帧都能当梗。",
+          "confidence": "high",
+          "tags": [
+            "mygo",
+            "avemujica",
+            "bangdream",
+            "动漫推荐",
+            "丰川祥子"
+          ],
+          "aliases": [
+            "主PV"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7720575160831639417"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7719836218917421307",
+          "title": "玩原神抽出冰皇后必发的朋友圈文案",
+          "status": "fresh",
+          "first_seen": "2026-12-16",
+          "first_seen_text": "林少帅解说 · 12月16日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "抽到至冬冰之女皇/冰皇后后，朋友圈必须发的几条抽象晒卡文案：明明狂喜，还要假装不想要。",
+          "origin": "《原神》至冬与“冰之女皇/安娜丝塔夏”相关抽卡内容走红，林少帅盘点了抽中后的朋友圈文案。",
+          "usage": "抽卡出货时复制：“唉，又出了，怎么办”“我也不想要啊”。",
+          "why": "抽卡人的虚伪谦虚被统一成模板，晒卡也要讲抽象。",
+          "confidence": "high",
+          "tags": [
+            "朋友圈",
+            "原神",
+            "安娜丝塔夏",
+            "原神至冬",
+            "冰之女皇"
+          ],
+          "aliases": [
+            "抽到冰皇后",
+            "晒卡文案"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7719836218917421307"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7719457938233901745",
+          "title": "看完这些“vibe科普”再也不想穿越回古代了",
+          "status": "fresh",
+          "first_seen": "2026-12-15",
+          "first_seen_text": "林少帅解说 · 12月15日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "用 vibe 科普讲二十四孝和古代猎奇日常，内容又阴间又好笑——看完立刻治好穿越梦。",
+          "origin": "林少帅二创 @纸鸢 的古代猎奇科普，套上“vibe 科普”的新潮讲法。",
+          "usage": "看到古装穿越视频，评论区接“先看完 vibe 科普再决定”。",
+          "why": "穿越爽文滤镜碎一地：古代的生活可能比你想象的更恐怖。",
+          "confidence": "high",
+          "tags": [
+            "恐怖故事",
+            "二十四孝",
+            "古代",
+            "抽象",
+            "猎奇"
+          ],
+          "aliases": [
+            "vibe科普",
+            "穿越古代"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7719457938233901745"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7719070445093823353",
+          "title": "《星夜铠》登场！发布会体验",
+          "status": "fresh",
+          "first_seen": "2026-12-14",
+          "first_seen_text": "林少帅解说 · 12月14日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "1987 新特摄《星夜铠》广州发布会：车、铠甲、变身动作全都有，情怀拉满。",
+          "origin": "林少帅去《星夜铠》12 月广州发布会后的体验视频。",
+          "usage": "特摄评论区刷“星夜铠，启动！”。",
+          "why": "成年人看到新特摄实体道具还是忍不住中二起来。",
+          "confidence": "high",
+          "tags": [
+            "星夜铠发布会",
+            "星夜铠",
+            "特摄",
+            "奥飞"
+          ],
+          "aliases": [
+            "星夜铠"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7719070445093823353"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7718354626923572401",
+          "title": "班上最容易被起哄传成一对的几种组合",
+          "status": "fresh",
+          "first_seen": "2026-12-12",
+          "first_seen_text": "林少帅解说 · 12月12日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "高中班里最容易被同学起哄成一对的几种组合：同桌、学习搭子、每天互怼的欢喜冤家。",
+          "origin": "林少帅的校园记忆盘点，真实还原那些年被全班“磕”过的组合。",
+          "usage": "艾特同桌/好朋友：“说的就是你们”。",
+          "why": "谁学生时代没被起哄过，一看就自动代入。",
+          "confidence": "high",
+          "tags": [
+            "校园生活",
+            "真实还原",
+            "感情",
+            "抽象",
+            "高中"
+          ],
+          "aliases": [
+            "起哄传成一对"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7718354626923572401"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7717980724946565883",
+          "title": "盘点四种最逆天猎奇的「人生副本」",
+          "status": "fresh",
+          "first_seen": "2026-12-11",
+          "first_seen_text": "林少帅解说 · 12月11日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "把离谱人生当成游戏可选副本：逆天、猎奇、真实还原，四种点进去都不太想玩。",
+          "origin": "林少帅解说“人生副本”系列，素材来自 @你的恋爱副本 @剧本之外。",
+          "usage": "现实太离谱时自嘲：“我选到第 X 种人生副本了”。",
+          "why": "把人生讲成游戏副本，越惨越像在打地狱难度。",
+          "confidence": "high",
+          "tags": [
+            "人生副本",
+            "抽象",
+            "猎奇",
+            "真实还原",
+            "人类一败涂地"
+          ],
+          "aliases": [
+            "人生副本"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7717980724946565883"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7717596771468614587",
+          "title": "《丰川家的晚餐》第二话：祥子化作钓鱼佬",
+          "status": "fresh",
+          "first_seen": "2026-12-10",
+          "first_seen_text": "林少帅解说 · 12月10日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "MyGO 同人抽象漫画《丰川家的晚餐》第二话：丰川祥子变成了钓鱼佬，大小姐形象彻底不要了。",
+          "origin": "林少帅 MyGO 抽象二创系列，“丰川祥子”混搭“钓鱼佬”的荒诞续集。",
+          "usage": "MyGO 粉丝评论区接“祥子今天钓到什么/丰川家的晚餐吃鱼了”。",
+          "why": "大小姐祥子和钓鱼佬的极致反差，越离谱越认真。",
+          "confidence": "high",
+          "tags": [
+            "丰川祥子",
+            "bangdream",
+            "明日方舟",
+            "avemujica",
+            "抽象"
+          ],
+          "aliases": [
+            "丰川家的晚餐",
+            "祥子钓鱼佬"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7717596771468614587"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7717230404789817081",
+          "title": "12月最莫名其妙的各种外星人科普打架",
+          "status": "fresh",
+          "first_seen": "2026-12-09",
+          "first_seen_text": "林少帅解说 · 12月9日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "12 月一堆 AI 外星人科普号互相打架：一本正经地讲外星文明、猎奇理论，越看越离谱。",
+          "origin": "林少帅盘点的 AI 外星人科普乱象，标签 #ai外星人 #外星人科普。",
+          "usage": "看到离谱科普，评论区接“外星人科普又打起来了”。",
+          "why": "AI 生成的伪科普一个比一个认真，离谱到好笑。",
+          "confidence": "high",
+          "tags": [
+            "ai外星人",
+            "外星人科普",
+            "抽象",
+            "猎奇",
+            "mj"
+          ],
+          "aliases": [
+            "外星人科普打架"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7717230404789817081"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "7716857428667617125",
+          "title": "逆天史袅屁 AI 人生副本",
+          "status": "fresh",
+          "first_seen": "2026-12-08",
+          "first_seen_text": "林少帅解说 · 12月8日",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "又是“人生副本”系列：这次是“史袅屁”（屎尿屁）级别的逆天 AI 猎奇人生，看完只想说这副本狗都不玩。",
+          "origin": "林少帅的人生副本系列，素材来自 @你的恋爱副本 @人生副本档案馆，主打恶趣味和猎奇。",
+          "usage": "评论区自嘲：“这种副本为什么还要给我推荐”。",
+          "why": "AI 猎奇故事 + 重口味尴尬现场，越嫌弃越想看。",
+          "confidence": "high",
+          "tags": [
+            "抽象",
+            "猎奇",
+            "人生副本",
+            "真实还原",
+            "逆天"
+          ],
+          "aliases": [
+            "史袅屁",
+            "AI人生副本"
+          ],
+          "sources": [
+            {
+              "label": "原视频 · 林少帅解说",
+              "url": "https://www.douyin.com/video/7716857428667617125"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "lin-200chou",
+          "title": "资产过200抽的先生",
+          "status": "fresh",
+          "first_seen": "2026-12-12",
+          "first_seen_text": "林少帅解说 · 12月中旬",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "把原神抽卡讲成华尔街投资：采访一位“资产过 200 抽”的先生，他说要把全部抽数投资给至冬的“Anastasya”。",
+          "origin": "林少帅的《原神》至冬/冰之女皇二创，用财经采访的口吻聊抽卡。",
+          "usage": "抽卡前在评论区玩：“我已全仓 Anastasya”“资产过200抽”。",
+          "why": "用“投资”“全仓”“资产过200抽”这些金融词一本正经地聊抽卡，太能装了。",
+          "confidence": "high",
+          "tags": [
+            "投资",
+            "天才交易员",
+            "原神",
+            "至冬",
+            "华尔街"
+          ],
+          "aliases": [
+            "今天采访了一名资产过200抽的先生",
+            "Anastasya"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 今天采访了一名资产过200抽的先生",
+              "url": "https://www.douyin.com/search/%E4%BB%8A%E5%A4%A9%E9%87%87%E8%AE%BF%E4%BA%86%E4%B8%80%E5%90%8D%E8%B5%84%E4%BA%A7%E8%BF%87200%E6%8A%BD%E7%9A%84%E5%85%88%E7%94%9F"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "lin-fengchuan-dinner-2",
+          "title": "《丰川家的晚餐》第二话连载提醒",
+          "status": "fresh",
+          "first_seen": "2026-12-10",
+          "first_seen_text": "林少帅解说 · 12月中旬",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "丰川家晚餐第二话连载提醒，MyGO 同人抽象漫画又更新了；祥子继续在晚餐桌边整活。",
+          "origin": "林少帅 MyGO 同人《丰川家的晚餐》连载相关视频。",
+          "usage": "MyGO 粉丝在评论区接“已追更”“今天吃啥”。",
+          "why": "把 MyGO 角色放进餐桌连续剧，日常又离谱。",
+          "confidence": "high",
+          "tags": [
+            "丰川祥子",
+            "bangdream",
+            "avemujica",
+            "疯狂星期四",
+            "漫画"
+          ],
+          "aliases": [
+            "以防你不知道",
+            "丰川家的晚餐"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 以防你不知道 今天丰川家的晚餐第二话连载",
+              "url": "https://www.douyin.com/search/%E4%BB%A5%E9%98%B2%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%20%E4%BB%8A%E5%A4%A9%E4%B8%B0%E5%B7%9D%E5%AE%B6%E7%9A%84%E6%99%9A%E9%A4%90%E7%AC%AC%E4%BA%8C%E8%AF%9D%E8%BF%9E%E8%BD%BD"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "buneng-mada",
+          "title": "不能骂我呀",
+          "status": "fresh",
+          "first_seen": "2026-11-28",
+          "first_seen_text": "11月底起被配音二创刷屏",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "带点撒娇和耍赖的“你不能骂我呀”被剪成佐助、永雏塔菲、迪迦等配音二创，评论区人人都在装无辜。",
+          "origin": "11 月底起在抖音刷屏的台词二创，常见 #火影忍者 #永雏塔菲 #侃爷 等配音版本；12 月仍有梗百科在解释。",
+          "usage": "被吐槽时回一句“你不能骂我呀”，或者给角色配上这句台词。",
+          "why": "明明在耍赖还理直气壮，配上动漫/抽象名人声音特别欠揍。",
+          "confidence": "high",
+          "tags": [
+            "配音",
+            "火影忍者",
+            "永雏塔菲",
+            "抽象"
+          ],
+          "aliases": [
+            "你不能骂我呀"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 你不能骂我呀 是什么梗",
+              "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%8D%E8%83%BD%E9%AA%82%E6%88%91%E5%91%80%20%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "xuesu",
+          "title": "学酥",
+          "status": "revived",
+          "first_seen": "2026-11-15",
+          "first_seen_text": "11月中旬起刷屏 · 老词回潮",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "介于学霸和学渣之间的“学酥”：一捏就成形，一松手就掉渣——家长盯一下还行，不盯就散成一盘沙。",
+          "origin": "11 月中旬起在短视频平台密集刷屏的老词回潮：形容看似像学霸、实则基础不稳、全靠临时抱佛脚的学生。",
+          "usage": "自嘲学习状态：“我就是学酥，捏一捏还成型，一松手就掉渣”。",
+          "why": "学渣/学霸都不够形容，家长一捏就懂，太真实。",
+          "confidence": "high",
+          "tags": [
+            "学生",
+            "学习",
+            "回潮",
+            "家长"
+          ],
+          "aliases": [
+            "学酥是什么",
+            "捏一捏还能成型"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 学酥 是什么梗",
+              "url": "https://www.douyin.com/search/%E5%AD%A6%E9%85%A5%20%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "dongzhi-putao",
+          "title": "冬至·葡萄成熟时",
+          "status": "revived",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "每年冬至固定“解冻” · 12月22日冬至",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "每年冬至“解冻”的《葡萄成熟时》：陈奕迅唱“差不多冬至，一早一晚还是有雨”，网友把它叫“电子汤圆/冬至之歌”。",
+          "origin": "每年冬至前后都会复活的固定梗：陈奕迅《葡萄成熟时》的歌词应景，被剪成陪伴、思念、年度等待主题。",
+          "usage": "冬至发朋友圈/视频配《葡萄成熟时》；评论区接“差不多冬至”。",
+          "why": "一句歌词自带季节感，到了冬至就像定时解冻的集体回忆。",
+          "confidence": "high",
+          "tags": [
+            "冬至",
+            "陈奕迅",
+            "葡萄成熟时",
+            "电子汤圆",
+            "季节回潮"
+          ],
+          "aliases": [
+            "冬至之歌",
+            "差不多冬至"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 冬至 葡萄成熟时",
+              "url": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%20%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        },
+        {
+          "id": "dongbei-jilin",
+          "title": "东北吉林童话",
+          "status": "revived",
+          "first_seen": "2026-11-01",
+          "first_seen_text": "11月起在抖音抽象圈流行",
+          "added_at": "2026-12-23T22:26:26+08:00",
+          "summary": "东北短剧的抽象名场面：一言不合就慢动作、怼脸、念黑神话式台词，像童话又像黑帮片。",
+          "origin": "11 月起抖音抽象圈的东北短剧二创，常配《黑神话：悟空》配乐，网友把它称作“东北吉林童话”/“辽斋”。",
+          "usage": "看到东北口音+慢动作的日常视频，评论区接“吉林童话”“一集入坑”。",
+          "why": "土味短剧+史诗配乐的双重反差，越严肃越好笑。",
+          "confidence": "high",
+          "tags": [
+            "东北",
+            "抽象",
+            "慢动作",
+            "黑神话",
+            "辽斋"
+          ],
+          "aliases": [
+            "吉林童话",
+            "东北版吉林童话",
+            "辽斋"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 东北吉林童话",
+              "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%90%89%E6%9E%97%E7%AB%A5%E8%AF%9D"
+            },
+            {
+              "label": "林少帅解说 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

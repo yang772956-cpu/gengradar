@@ -72,7 +72,7 @@
       '<li><a href="' + esc(safeUrl(source.url)) + '" target="_blank" rel="noopener noreferrer">' +
       '<span>' + esc(source.label || '查看来源') + '</span></a></li>'
     )).join('');
-    const confidence = item.confidence === 'high' ? '双源核实' : '单一来源';
+    const confidence = item.confidence === 'high' ? '来源可查' : '待核实';
     const number = String(index + 1).padStart(2, '0');
 
     return (
