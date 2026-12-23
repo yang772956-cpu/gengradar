@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efdf">
+  <meta name="description" content="梗雷达：每天 09:00 和 21:00 自动收集、核实并解释最新的网络热梗。只收新梗，注明来源。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="format-detection" content="telephone=no">
+  <title>梗雷达 · 新梗，比朋友先知道</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#feed">跳到新梗</a>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="梗雷达首页">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span class="brand-name">梗雷达</span>
+    </a>
+    <div class="top-actions">
+      <button id="refreshBtn" class="ghost-btn" type="button" aria-label="刷新新梗">↻ 刷新</button>
+      <button id="installBtn" class="install-btn" type="button" hidden>安装</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-radar" aria-hidden="true"><span></span></div>
+      <p class="overline"><span class="live-dot"></span> LIVE RADAR <span class="slash">/</span> 每天 09:00 · 21:00</p>
+      <h1 id="heroTitle">在它刷屏之前，<br><span>先看懂它。</span></h1>
+      <p class="hero-copy">只收新梗，不收旧闻。你刷不到的那些，我替你盯着。</p>
+      <div class="hero-stats" aria-label="数据概况">
+        <div><strong id="statCount">—</strong><span>已收录</span></div>
+        <div><strong id="statUpdated">—</strong><span>最近扫描</span></div>
+        <div><strong id="statNext">—</strong><span>下次扫描</span></div>
+      </div>
+    </section>
+
+    <aside class="push-banner">
+      <div class="push-copy">
+        <span class="push-glyph" aria-hidden="true">↗</span>
+        <div>
+          <strong>让新梗来找你</strong>
+          <small>装个 ntfy，有新梗直接推到你安卓手机</small>
+        </div>
+      </div>
+      <a class="push-cta" href="./push.html">开启推送</a>
+    </aside>
+
+    <section class="toolbar" aria-label="搜索和筛选">
+      <label class="searchbox">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="搜梗、搜句子、搜用法…" autocomplete="off" enterkeyhint="search" aria-label="搜索新梗">
+      </label>
+      <div id="filters" class="filters" role="group" aria-label="按类型筛选">
+        <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="fresh" aria-pressed="false">新信号</button>
+        <button class="chip" type="button" data-filter="revived" aria-pressed="false">回潮</button>
+      </div>
+    </section>
+
+    <div class="feed-heading">
+      <div>
+        <p class="kicker">NEW SIGNALS</p>
+        <h2>刚刚有什么新梗</h2>
+      </div>
+      <span id="countLabel" class="count-label"></span>
+    </div>
+
+    <section id="feed" class="feed" aria-live="polite" aria-busy="true">
+      <div class="loading-card">
+        <span class="loading-ring" aria-hidden="true"></span>
+        <p>正在扫描新梗…</p>
+      </div>
+    </section>
+
+    <section class="how" aria-labelledby="howTitle">
+      <p class="kicker">HOW IT WORKS</p>
+      <h2 id="howTitle">不是热搜搬运，<br>是替你先做一遍功课。</h2>
+      <ol class="steps">
+        <li><b>01</b><span>从抖音热搜、公开榜单和梗百科里捞候选</span></li>
+        <li><b>02</b><span>去掉推过的旧梗，找每个梗的出处</span></li>
+        <li><b>03</b><span>至少两个公开来源交叉核对，再发布</span></li>
+      </ol>
+      <p class="disclaimer">AI 整理可能有误。每张卡片都附来源链接，点进去可以核对原文。只收公开的娱乐向网络梗，不搬运视频本体。</p>
+    </section>
+
+    <footer class="footer">
+      <span>梗雷达 · 每日两次</span>
+      <span class="footer-links"><a href="./push.html">手机推送</a><a href="./data/feed.json">数据</a></span>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">需要开启 JavaScript 才能读取最新梗。</p></noscript>
+  <script src="./app.js?v=1" defer></script>
+</body>
+</html>
