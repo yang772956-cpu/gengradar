@@ -22,7 +22,7 @@
       <span class="brand-name">梗雷达</span>
     </a>
     <div class="top-actions">
-      <button id="refreshBtn" class="ghost-btn" type="button" aria-label="刷新新梗">↻ 刷新</button>
+      <button id="refreshBtn" class="ghost-btn" type="button" aria-label="换一批新梗">↻ 换一批</button>
       <button id="installBtn" class="install-btn" type="button" hidden>安装</button>
     </div>
   </header>
@@ -78,6 +78,14 @@
       </div>
     </section>
 
+    <div class="next-wrap">
+      <button id="nextBatchBtn" class="next-batch" type="button">
+        <span class="next-batch-copy">这批没意思？</span>
+        <strong>换一批 ↻</strong>
+      </button>
+      <p class="next-tip">每批 20 条 · 从 72 小时鲜货池里接着抽</p>
+    </div>
+
     <section class="how" aria-labelledby="howTitle">
       <p class="kicker">HOW IT WORKS</p>
       <h2 id="howTitle">不是热搜搬运，<br>是替你先做一遍功课。</h2>
@@ -97,6 +105,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <noscript><p class="noscript">需要开启 JavaScript 才能读取最新梗。</p></noscript>
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

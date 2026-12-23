@@ -1,38 +1,36 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-23T22:26:26+08:00",
-  "last_checked_at": "2026-12-23T22:26:26+08:00",
+  "updated_at": "2026-12-23T22:48:42+08:00",
+  "last_checked_at": "2026-12-23T22:48:42+08:00",
   "next_check_at": "2026-12-24T09:00:00+08:00",
-  "edition": "试吃批 01",
+  "edition": "鲜货池 01 · 72h",
   "channels": [
     {
       "id": "memes",
-      "name": "林少帅 · 试吃批",
-      "updated_at": "2026-12-23T22:26:26+08:00",
+      "name": "72h 多源鲜货",
+      "updated_at": "2026-12-23T22:48:42+08:00",
       "items": [
         {
           "id": "7722434500433691003",
           "title": "如何速成一位满分男教程",
           "status": "fresh",
           "first_seen": "2026-12-23",
-          "first_seen_text": "林少帅解说 · 12月23日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "把火影忍者、MyGO 和一堆抽象桥段塞进“满分男速成教程”，每一条建议都在让人越来越离谱。",
-          "origin": "林少帅解说 12 月 23 日的抽象二创：用一本正经的“教程”把二次元角色、火影忍者和猎奇操作混在一起。",
-          "usage": "评论区自嘲：“我离满分男就差这节了”；遇到离谱操作也可以说“满分男教程又更新了”。",
-          "why": "“教程”的正经腔配完全不靠谱的内容，越学越抽象。",
+          "first_seen_text": "林少帅解说 · 12月23日 17:49",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "如何速成一位满分男教程",
+          "origin": "来自「林少帅解说」的 72 小时新视频，原文案：如何速成一位满分男教程",
+          "usage": "在评论区接「如何速成一位满分男教程」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（林少帅解说）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
             "抽象",
             "二次元",
             "火影忍者",
-            "MyGO",
+            "mygo",
             "猎奇"
           ],
-          "aliases": [
-            "满分男教程"
-          ],
+          "aliases": [],
           "sources": [
             {
               "label": "原视频 · 林少帅解说",
@@ -46,15 +44,15 @@
         },
         {
           "id": "7722338742913162341",
-          "title": "甘肃人上炕",
+          "title": "“甘肃人上炕”恐成月末偷榜国服大赢家",
           "status": "fresh",
           "first_seen": "2026-12-23",
-          "first_seen_text": "林少帅解说 · 12月23日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "甘肃口音的“上炕”被剪成月末黑马宣言——“甘肃人上炕”恐成偷榜国服大赢家。",
-          "origin": "近期抖音抽象区流行的地域口音/情景模仿“甘肃人上炕”；林少帅用“偷榜国服大赢家”的解说腔把它重新包装。",
-          "usage": "看到西北口音、冬天上炕的画面，评论区接“甘肃人上炕”“快上炕”。",
-          "why": "土味口音撞上“国服大赢家”的宏大叙事，越正经越好笑。",
+          "first_seen_text": "林少帅解说 · 12月23日 11:38",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "“甘肃人上炕”恐成月末偷榜国服大赢家",
+          "origin": "来自「林少帅解说」的 72 小时新视频，原文案：“甘肃人上炕”恐成月末偷榜国服大赢家",
+          "usage": "在评论区接「“甘肃人上炕”恐成月末偷榜国服大赢家」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（林少帅解说）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
             "甘肃人上炕",
@@ -63,10 +61,7 @@
             "抽象",
             "真实还原"
           ],
-          "aliases": [
-            "甘肃上炕",
-            "上炕"
-          ],
+          "aliases": [],
           "sources": [
             {
               "label": "原视频 · 林少帅解说",
@@ -83,23 +78,21 @@
           "title": "摇到这个的就给你这个",
           "status": "fresh",
           "first_seen": "2026-12-21",
-          "first_seen_text": "林少帅解说 · 12月21日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "把 MyGO 高松灯、棍母、孙笑川丢进随机奖池：摇到哪个，这个视频就归哪个抽象阵营。",
-          "origin": "林少帅解说的 MyGO/抽象主播混合整活，用“摇到就给”的随机规则做选择题。",
-          "usage": "评论区接“摇到高松灯了，我认”；也可以拿来做朋友间的抽象抽签。",
-          "why": "二次元美少女和抽象男网红同池，抽出来的结果永远让人意想不到。",
+          "first_seen_text": "林少帅解说 · 12月21日 17:01",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "摇到这个的就给你这个",
+          "origin": "来自「林少帅解说」的 72 小时新视频，原文案：摇到这个的就给你这个",
+          "usage": "在评论区接「摇到这个的就给你这个」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（林少帅解说）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "MyGO",
+            "mygo",
             "高松灯",
             "bangdream",
             "棍母",
             "孙笑川"
           ],
-          "aliases": [
-            "摇到这个"
-          ],
+          "aliases": [],
           "sources": [
             {
               "label": "原视频 · 林少帅解说",
@@ -112,501 +105,1376 @@
           ]
         },
         {
-          "id": "7721333001733646265",
-          "title": "FX战士久留美圆满完结",
+          "id": "7721954940393901350",
+          "title": "甘肃响尾蛇来抢赛季末国标了~",
           "status": "fresh",
-          "first_seen": "2026-12-20",
-          "first_seen_text": "林少帅解说 · 12月20日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "《FX战士久留美》完结：四个炒汇女孩命运多舛，林少帅总结成一句“圆满完结”。",
-          "origin": "动画/漫画《FX战士久留美》完结后，林少帅解说做的观后感。",
-          "usage": "看完动画在评论区接“四个女孩赚了吗/亏了吗”。",
-          "why": "把炒外汇的血泪史包装成青春伤痛文学，越看越好笑。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "啥都懂点 · 12月22日 10:48",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "甘肃响尾蛇来抢赛季末国标了~",
+          "origin": "来自「啥都懂点」的 72 小时新视频，原文案：甘肃响尾蛇来抢赛季末国标了~",
+          "usage": "在评论区接「甘肃响尾蛇来抢赛季末国标了~」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（啥都懂点）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "FX战士久留美",
-            "久留美",
-            "动漫",
-            "人生感悟"
+            "甘肃",
+            "上炕",
+            "甘肃响尾蛇"
           ],
-          "aliases": [
-            "久留美"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7721333001733646265"
+              "label": "原视频 · 啥都懂点",
+              "url": "https://www.douyin.com/video/7721954940393901350"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "啥都懂点 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAADzMtYxK_7a2IpyO91t94IjmVbyhQjaWIoTtgyCJmJYU"
             }
           ]
         },
         {
-          "id": "7720957877725047226",
-          "title": "光速锐评MyGO Mujica十人新常服",
+          "id": "7722335674233310499",
+          "title": "年度梗王之争：你最喜欢今年的哪个梗呢？全片由即梦AI制作~",
           "status": "fresh",
-          "first_seen": "2026-12-19",
-          "first_seen_text": "林少帅解说 · 12月19日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "MyGO!!!!! 和 Ave Mujica 十个人的新常服被光速锐评：演出服太“雷霆”了，不想评价。",
-          "origin": "MyGO/Mujica 新常服公开后，林少帅解说的吐槽视频，粉丝在评论区一起审判穿搭。",
-          "usage": "看到离谱穿搭，评论一句“太雷霆了，不想评价”。",
-          "why": "粉丝对自家角色新衣服的崩溃，配上“雷霆”这个抽象形容词，又气又好笑。",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "软糖星挑战 · 12月23日 11:26",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "年度梗王之争：你最喜欢今年的哪个梗呢？全片由即梦AI制作~",
+          "origin": "来自「软糖星挑战」的 72 小时新视频，原文案：年度梗王之争：你最喜欢今年的哪个梗呢？全片由即梦AI制作~",
+          "usage": "在评论区接「年度梗王之争：你最喜欢今年的哪个梗呢？全片由即梦AI制作~」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（软糖星挑战）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "穿搭",
-            "MyGO",
-            "Ave Mujica",
-            "bangdream",
-            "千早爱音"
+            "未来导演扶持计划",
+            "自制综艺",
+            "即梦AI创作者成长计划",
+            "复仇者联盟",
+            "抖音热点记忆2026"
           ],
-          "aliases": [
-            "太雷霆了",
-            "新常服"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7720957877725047226"
+              "label": "原视频 · 软糖星挑战",
+              "url": "https://www.douyin.com/video/7722335674233310499"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "软糖星挑战 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAATfUpZAAWyLQaXzhbVZYWRaHzQ4EoaBxsnksvtNOq4B8"
             }
           ]
         },
         {
-          "id": "7720575160831639417",
-          "title": "mygo mujica 主 PV 预告和观后感",
+          "id": "7722374468614797978",
+          "title": "我的认知程度be like",
           "status": "fresh",
-          "first_seen": "2026-12-18",
-          "first_seen_text": "林少帅解说 · 12月18日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "MyGO 和 Ave Mujica 新主 PV 来了，林少帅边看边吐槽：预告信息量很大，表情很复杂。",
-          "origin": "林少帅对 MyGO/Mujica 主 PV 的截图式观后感，二次元圈跟评。",
-          "usage": "等新番时在评论区发“先看 PV 解馋/又开始发病了”。",
-          "why": "粉丝等新内容的焦急和过度解读，每帧都能当梗。",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "小布偶（探索世界） · 12月23日 13:56",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "我的认知程度be like",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：我的认知程度be like",
+          "usage": "在评论区接「我的认知程度be like」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "mygo",
-            "avemujica",
-            "bangdream",
-            "动漫推荐",
-            "丰川祥子"
+            "我的世界"
           ],
-          "aliases": [
-            "主PV"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7720575160831639417"
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7722374468614797978"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
             }
           ]
         },
         {
-          "id": "7719836218917421307",
-          "title": "玩原神抽出冰皇后必发的朋友圈文案",
+          "id": "7722291705512977010",
+          "title": "最团结的梗诞生了",
           "status": "fresh",
-          "first_seen": "2026-12-16",
-          "first_seen_text": "林少帅解说 · 12月16日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "抽到至冬冰之女皇/冰皇后后，朋友圈必须发的几条抽象晒卡文案：明明狂喜，还要假装不想要。",
-          "origin": "《原神》至冬与“冰之女皇/安娜丝塔夏”相关抽卡内容走红，林少帅盘点了抽中后的朋友圈文案。",
-          "usage": "抽卡出货时复制：“唉，又出了，怎么办”“我也不想要啊”。",
-          "why": "抽卡人的虚伪谦虚被统一成模板，晒卡也要讲抽象。",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "小布偶（探索世界） · 12月23日 08:35",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "最团结的梗诞生了",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：最团结的梗诞生了",
+          "usage": "在评论区接「最团结的梗诞生了」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "朋友圈",
-            "原神",
-            "安娜丝塔夏",
-            "原神至冬",
-            "冰之女皇"
+            "热梗",
+            "当代网友",
+            "我的世界"
           ],
-          "aliases": [
-            "抽到冰皇后",
-            "晒卡文案"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7719836218917421307"
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7722291705512977010"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
             }
           ]
         },
         {
-          "id": "7719457938233901745",
-          "title": "看完这些“vibe科普”再也不想穿越回古代了",
+          "id": "7722054345625930227",
+          "title": "我对待不同快递的态度be like",
           "status": "fresh",
-          "first_seen": "2026-12-15",
-          "first_seen_text": "林少帅解说 · 12月15日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "用 vibe 科普讲二十四孝和古代猎奇日常，内容又阴间又好笑——看完立刻治好穿越梦。",
-          "origin": "林少帅二创 @纸鸢 的古代猎奇科普，套上“vibe 科普”的新潮讲法。",
-          "usage": "看到古装穿越视频，评论区接“先看完 vibe 科普再决定”。",
-          "why": "穿越爽文滤镜碎一地：古代的生活可能比你想象的更恐怖。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "小布偶（探索世界） · 12月22日 17:14",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "我对待不同快递的态度be like",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：我对待不同快递的态度be like",
+          "usage": "在评论区接「我对待不同快递的态度be like」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "恐怖故事",
-            "二十四孝",
-            "古代",
+            "快递",
+            "数码产品",
+            "生活用品"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7722054345625930227"
+            },
+            {
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
+            }
+          ]
+        },
+        {
+          "id": "7721917285707232410",
+          "title": "你不得不承认你正在变老的几个事实",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "小布偶（探索世界） · 12月22日 08:22",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "你不得不承认你正在变老的几个事实",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：你不得不承认你正在变老的几个事实",
+          "usage": "在评论区接「你不得不承认你正在变老的几个事实」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "人开始变老的几个特征",
+            "到岁数就会知道的事"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7721917285707232410"
+            },
+            {
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
+            }
+          ]
+        },
+        {
+          "id": "7721739068787650970",
+          "title": "你认为今年最舒服最好玩的梗是哪个",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "小布偶（探索世界） · 12月21日 20:51",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "你认为今年最舒服最好玩的梗是哪个",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：你认为今年最舒服最好玩的梗是哪个",
+          "usage": "在评论区接「你认为今年最舒服最好玩的梗是哪个」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "网络热梗"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7721739068787650970"
+            },
+            {
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
+            }
+          ]
+        },
+        {
+          "id": "7721629019627835849",
+          "title": "大脑为什么要删除三岁之前的记忆",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "小布偶（探索世界） · 12月21日 13:44",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "大脑为什么要删除三岁之前的记忆",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：大脑为什么要删除三岁之前的记忆",
+          "usage": "在评论区接「大脑为什么要删除三岁之前的记忆」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "大脑",
+            "海马体"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7721629019627835849"
+            },
+            {
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
+            }
+          ]
+        },
+        {
+          "id": "7721546261589608179",
+          "title": "马上过年了教你们一些餐桌小妙招",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "小布偶（探索世界） · 12月21日 08:23",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "马上过年了教你们一些餐桌小妙招",
+          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：马上过年了教你们一些餐桌小妙招",
+          "usage": "在评论区接「马上过年了教你们一些餐桌小妙招」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "小妙招"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 小布偶（探索世界）",
+              "url": "https://www.douyin.com/video/7721546261589608179"
+            },
+            {
+              "label": "小布偶（探索世界） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
+            }
+          ]
+        },
+        {
+          "id": "7722493259533246385",
+          "title": "诛仙台DJ",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "热梗速报员 · 12月23日 21:37",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "诛仙台DJ",
+          "origin": "来自「热梗速报员」的 72 小时新视频，原文案：诛仙台DJ",
+          "usage": "在评论区接「诛仙台DJ」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗速报员）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "诛仙台",
+            "梗",
+            "诛仙台DJ"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗速报员",
+              "url": "https://www.douyin.com/video/7722493259533246385"
+            },
+            {
+              "label": "热梗速报员 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAPL7jSBWuL-UuYdJ6t5CXSNUqTFvpKEjXMTxmxODbP54"
+            }
+          ]
+        },
+        {
+          "id": "7722171033562585721",
+          "title": "大阪与做题王是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "热梗速报员 · 12月23日 00:47",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "大阪与做题王是什么梗",
+          "origin": "来自「热梗速报员」的 72 小时新视频，原文案：大阪与做题王是什么梗",
+          "usage": "在评论区接「大阪与做题王是什么梗」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗速报员）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "做题王",
+            "大阪",
+            "梗图",
+            "校园搭子",
+            "校园故事"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗速报员",
+              "url": "https://www.douyin.com/video/7722171033562585721"
+            },
+            {
+              "label": "热梗速报员 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAPL7jSBWuL-UuYdJ6t5CXSNUqTFvpKEjXMTxmxODbP54"
+            }
+          ]
+        },
+        {
+          "id": "7721728950736979642",
+          "title": "全面战争模拟器是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗速报员 · 12月21日 20:12",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "全面战争模拟器是什么梗",
+          "origin": "来自「热梗速报员」的 72 小时新视频，原文案：全面战争模拟器是什么梗",
+          "usage": "在评论区接「全面战争模拟器是什么梗」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗速报员）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "全面战争模拟器",
+            "滚木",
+            "梗"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗速报员",
+              "url": "https://www.douyin.com/video/7721728950736979642"
+            },
+            {
+              "label": "热梗速报员 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAPL7jSBWuL-UuYdJ6t5CXSNUqTFvpKEjXMTxmxODbP54"
+            }
+          ]
+        },
+        {
+          "id": "7721424405242719147",
+          "title": "甘肃人上炕是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗速报员 · 12月21日 00:30",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "甘肃人上炕是什么梗",
+          "origin": "来自「热梗速报员」的 72 小时新视频，原文案：甘肃人上炕是什么梗",
+          "usage": "在评论区接「甘肃人上炕是什么梗」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗速报员）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "甘肃人上炕",
             "抽象",
-            "猎奇"
+            "梗"
           ],
-          "aliases": [
-            "vibe科普",
-            "穿越古代"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7719457938233901745"
+              "label": "原视频 · 热梗速报员",
+              "url": "https://www.douyin.com/video/7721424405242719147"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "热梗速报员 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAPL7jSBWuL-UuYdJ6t5CXSNUqTFvpKEjXMTxmxODbP54"
             }
           ]
         },
         {
-          "id": "7719070445093823353",
-          "title": "《星夜铠》登场！发布会体验",
+          "id": "7722438566520966450",
+          "title": "十万个名场面之：什么叫领头羊肉串？",
           "status": "fresh",
-          "first_seen": "2026-12-14",
-          "first_seen_text": "林少帅解说 · 12月14日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "1987 新特摄《星夜铠》广州发布会：车、铠甲、变身动作全都有，情怀拉满。",
-          "origin": "林少帅去《星夜铠》12 月广州发布会后的体验视频。",
-          "usage": "特摄评论区刷“星夜铠，启动！”。",
-          "why": "成年人看到新特摄实体道具还是忍不住中二起来。",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "十万个梗百科 · 12月23日 18:05",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "十万个名场面之：什么叫领头羊肉串？",
+          "origin": "来自「十万个梗百科」的 72 小时新视频，原文案：十万个名场面之：什么叫领头羊肉串？",
+          "usage": "在评论区接「十万个名场面之：什么叫领头羊肉串？」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（十万个梗百科）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "星夜铠发布会",
-            "星夜铠",
-            "特摄",
-            "奥飞"
+            "魔兽世界无限",
+            "魔兽世界",
+            "魔兽无限万人同屏大战"
           ],
-          "aliases": [
-            "星夜铠"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7719070445093823353"
+              "label": "原视频 · 十万个梗百科",
+              "url": "https://www.douyin.com/video/7722438566520966450"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "十万个梗百科 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAkUXyHqK9wwWZmAoxz7pB-fvkJZX9SXOdVnUII6KZafM"
             }
           ]
         },
         {
-          "id": "7718354626923572401",
-          "title": "班上最容易被起哄传成一对的几种组合",
+          "id": "7722045844425329929",
+          "title": "十万个梗百科之：歌者看海",
           "status": "fresh",
-          "first_seen": "2026-12-12",
-          "first_seen_text": "林少帅解说 · 12月12日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "高中班里最容易被同学起哄成一对的几种组合：同桌、学习搭子、每天互怼的欢喜冤家。",
-          "origin": "林少帅的校园记忆盘点，真实还原那些年被全班“磕”过的组合。",
-          "usage": "艾特同桌/好朋友：“说的就是你们”。",
-          "why": "谁学生时代没被起哄过，一看就自动代入。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "十万个梗百科 · 12月22日 16:41",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "十万个梗百科之：歌者看海",
+          "origin": "来自「十万个梗百科」的 72 小时新视频，原文案：十万个梗百科之：歌者看海",
+          "usage": "在评论区接「十万个梗百科之：歌者看海」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（十万个梗百科）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "校园生活",
-            "真实还原",
-            "感情",
-            "抽象",
-            "高中"
+            "火影忍者手游",
+            "阵营赛S6",
+            "火影主播阵营赛"
           ],
-          "aliases": [
-            "起哄传成一对"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7718354626923572401"
+              "label": "原视频 · 十万个梗百科",
+              "url": "https://www.douyin.com/video/7722045844425329929"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "十万个梗百科 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAkUXyHqK9wwWZmAoxz7pB-fvkJZX9SXOdVnUII6KZafM"
             }
           ]
         },
         {
-          "id": "7717980724946565883",
-          "title": "盘点四种最逆天猎奇的「人生副本」",
+          "id": "7721693639029673231",
+          "title": "十万个名场面之：请选择你的评论区3.0",
           "status": "fresh",
-          "first_seen": "2026-12-11",
-          "first_seen_text": "林少帅解说 · 12月11日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "把离谱人生当成游戏可选副本：逆天、猎奇、真实还原，四种点进去都不太想玩。",
-          "origin": "林少帅解说“人生副本”系列，素材来自 @你的恋爱副本 @剧本之外。",
-          "usage": "现实太离谱时自嘲：“我选到第 X 种人生副本了”。",
-          "why": "把人生讲成游戏副本，越惨越像在打地狱难度。",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "十万个梗百科 · 12月21日 17:55",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "十万个名场面之：请选择你的评论区3.0",
+          "origin": "来自「十万个梗百科」的 72 小时新视频，原文案：十万个名场面之：请选择你的评论区3.0",
+          "usage": "在评论区接「十万个名场面之：请选择你的评论区3.0」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（十万个梗百科）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "人生副本",
-            "抽象",
-            "猎奇",
-            "真实还原",
-            "人类一败涂地"
+            "神回复",
+            "神评论",
+            "万能公式",
+            "梗百科"
           ],
-          "aliases": [
-            "人生副本"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7717980724946565883"
+              "label": "原视频 · 十万个梗百科",
+              "url": "https://www.douyin.com/video/7721693639029673231"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "十万个梗百科 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAkUXyHqK9wwWZmAoxz7pB-fvkJZX9SXOdVnUII6KZafM"
             }
           ]
         },
         {
-          "id": "7717596771468614587",
-          "title": "《丰川家的晚餐》第二话：祥子化作钓鱼佬",
+          "id": "7721974758144773391",
+          "title": "【梗百科】xQc大战AI是啥梗？",
           "status": "fresh",
-          "first_seen": "2026-12-10",
-          "first_seen_text": "林少帅解说 · 12月10日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "MyGO 同人抽象漫画《丰川家的晚餐》第二话：丰川祥子变成了钓鱼佬，大小姐形象彻底不要了。",
-          "origin": "林少帅 MyGO 抽象二创系列，“丰川祥子”混搭“钓鱼佬”的荒诞续集。",
-          "usage": "MyGO 粉丝评论区接“祥子今天钓到什么/丰川家的晚餐吃鱼了”。",
-          "why": "大小姐祥子和钓鱼佬的极致反差，越离谱越认真。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "梗百科 · 12月22日 12:05",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "【梗百科】xQc大战AI是啥梗？ 本来的赌狗人设，现在直接摇身一变开始想要多读书了…… CV：伊闪闪 文案：大金鱼 后期：Matsukei",
+          "origin": "来自「梗百科」的 72 小时新视频，原文案：【梗百科】xQc大战AI是啥梗？ 本来的赌狗人设，现在直接摇身一变开始想要多读书了…… CV：伊闪闪 文案：大金鱼 后期：Matsukei",
+          "usage": "在评论区接「【梗百科】xQc大战AI是啥梗？」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗百科）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "丰川祥子",
-            "bangdream",
-            "明日方舟",
-            "avemujica",
+            "ai",
+            "爆裂鼓手",
+            "哥布林",
+            "降世神通",
+            "astra"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗百科",
+              "url": "https://www.douyin.com/video/7721974758144773391"
+            },
+            {
+              "label": "梗百科 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAEQmfXdILnl5pOI3QnLx8_T1B08-HagrkucPngsJRE3KOTA8VrdU3qnDlKPVPi5qq"
+            }
+          ]
+        },
+        {
+          "id": "7722487762179329295",
+          "title": "一个快三高的人哪跑得过高三的人，更何况他的对手永远年轻😋",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "梗姐姐 · 12月23日 21:16",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "一个快三高的人哪跑得过高三的人，更何况他的对手永远年轻😋",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：一个快三高的人哪跑得过高三的人，更何况他的对手永远年轻😋",
+          "usage": "在评论区接「一个快三高的人哪跑得过高三的人，更何况他的对手永远年轻😋」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "老师",
+            "老师日常",
+            "搞笑",
+            "高中",
+            "万万想不到"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7722487762179329295"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7722438256930884914",
+          "title": "老马你那双眼睛，看的也太远了吧",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "梗姐姐 · 12月23日 18:04",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "老马你那双眼睛，看的也太远了吧",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：老马你那双眼睛，看的也太远了吧",
+          "usage": "在评论区接「老马你那双眼睛，看的也太远了吧」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "xqc",
+            "ai",
+            "万物皆可vibe",
+            "人工智能",
+            "名场面"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7722438256930884914"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7722150277146545427",
+          "title": "依然~依然~就是拽就是有劲~",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "梗姐姐 · 12月22日 23:26",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "依然~依然~就是拽就是有劲~",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：依然~依然~就是拽就是有劲~",
+          "usage": "在评论区接「依然~依然~就是拽就是有劲~」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "桃子不淘编舞",
+            "请你抱着我抱着我什么话都别说",
+            "卡点",
+            "抖舞玩法模范生",
+            "酷姐"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7722150277146545427"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7722162875829161242",
+          "title": "从打铁花到竹海飞人，江寻千真得在非遗传承得路上越走越远",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "梗姐姐 · 12月23日 00:15",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "从打铁花到竹海飞人，江寻千真得在非遗传承得路上越走越远",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：从打铁花到竹海飞人，江寻千真得在非遗传承得路上越走越远",
+          "usage": "在评论区接「从打铁花到竹海飞人，江寻千真得在非遗传承得路上越走越远」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "江寻千",
+            "九月",
+            "非遗传承",
+            "竹海飞人",
+            "抖音非遗年度大赏"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7722162875829161242"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7722048924005010751",
+          "title": "王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "梗姐姐 · 12月22日 16:53",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……",
+          "usage": "在评论区接「王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "王甜心吃饺子",
+            "王甜心",
+            "冬至吃饺子",
+            "冬至",
             "抽象"
           ],
-          "aliases": [
-            "丰川家的晚餐",
-            "祥子钓鱼佬"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7717596771468614587"
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7722048924005010751"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
             }
           ]
         },
         {
-          "id": "7717230404789817081",
-          "title": "12月最莫名其妙的各种外星人科普打架",
+          "id": "7721700687226096931",
+          "title": "太洗脑啦！所有人和我一起哒哒哒哒~",
           "status": "fresh",
-          "first_seen": "2026-12-09",
-          "first_seen_text": "林少帅解说 · 12月9日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "12 月一堆 AI 外星人科普号互相打架：一本正经地讲外星文明、猎奇理论，越看越离谱。",
-          "origin": "林少帅盘点的 AI 外星人科普乱象，标签 #ai外星人 #外星人科普。",
-          "usage": "看到离谱科普，评论区接“外星人科普又打起来了”。",
-          "why": "AI 生成的伪科普一个比一个认真，离谱到好笑。",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "梗姐姐 · 12月21日 18:22",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "太洗脑啦！所有人和我一起哒哒哒哒~",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：太洗脑啦！所有人和我一起哒哒哒哒~",
+          "usage": "在评论区接「太洗脑啦！所有人和我一起哒哒哒哒~」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "ai外星人",
-            "外星人科普",
+            "崔叡娜",
+            "yena",
+            "catchcatch",
+            "CatchCatch舞蹈挑战",
+            "kpop"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7721700687226096931"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7721697422161874218",
+          "title": "什么叫新时代没有奴隶，除非她叫小好！",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "梗姐姐 · 12月21日 18:09",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "什么叫新时代没有奴隶，除非她叫小好！",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：什么叫新时代没有奴隶，除非她叫小好！",
+          "usage": "在评论区接「什么叫新时代没有奴隶，除非她叫小好！」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "小好",
+            "小好切片",
+            "小好的pk秘籍",
+            "娱乐评论大赏",
+            "网红"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7721697422161874218"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7721597699308555535",
+          "title": "谁在偷看我！人家会害羞的~",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "梗姐姐 · 12月21日 11:42",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "谁在偷看我！人家会害羞的~",
+          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：谁在偷看我！人家会害羞的~",
+          "usage": "在评论区接「谁在偷看我！人家会害羞的~」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "一点点喜欢",
+            "甜妹",
+            "tiramisu编舞",
+            "手势舞",
+            "害羞"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 梗姐姐",
+              "url": "https://www.douyin.com/video/7721597699308555535"
+            },
+            {
+              "label": "梗姐姐 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
+            }
+          ]
+        },
+        {
+          "id": "7721703256082205967",
+          "title": "十万个梗库之：袁世凯行为",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "十万个梗库（阿梗） · 12月21日 18:32",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "十万个梗库之：袁世凯行为",
+          "origin": "来自「十万个梗库（阿梗）」的 72 小时新视频，原文案：十万个梗库之：袁世凯行为",
+          "usage": "在评论区接「十万个梗库之：袁世凯行为」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（十万个梗库（阿梗））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "偷",
+            "无语",
+            "胜利果实",
+            "梗百科"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 十万个梗库（阿梗）",
+              "url": "https://www.douyin.com/video/7721703256082205967"
+            },
+            {
+              "label": "十万个梗库（阿梗） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAIHKDTGRA5yerLd6Oepmhybm48wuIrgvlgA50BJHkifdm1RODv_WAAyXrC-2lto4E"
+            }
+          ]
+        },
+        {
+          "id": "7722454463675370794",
+          "title": "馄饨肉是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "痒痒盘梗 · 12月23日 19:07",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "馄饨肉是什么梗？",
+          "origin": "来自「痒痒盘梗」的 72 小时新视频，原文案：馄饨肉是什么梗？",
+          "usage": "在评论区接「馄饨肉是什么梗？」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（痒痒盘梗）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "梗",
             "抽象",
-            "猎奇",
-            "mj"
+            "馄饨肉",
+            "混的入",
+            "漫威"
           ],
-          "aliases": [
-            "外星人科普打架"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7717230404789817081"
+              "label": "原视频 · 痒痒盘梗",
+              "url": "https://www.douyin.com/video/7722454463675370794"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "痒痒盘梗 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAwSkiCKgX2rdadsadfvArG-wJd9BB6O6wixxR8028uwvZ31nHUZUjAiuamFIwx55J"
             }
           ]
         },
         {
-          "id": "7716857428667617125",
-          "title": "逆天史袅屁 AI 人生副本",
+          "id": "7722044902401461530",
+          "title": "玩手机是什么梗？",
           "status": "fresh",
-          "first_seen": "2026-12-08",
-          "first_seen_text": "林少帅解说 · 12月8日",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "又是“人生副本”系列：这次是“史袅屁”（屎尿屁）级别的逆天 AI 猎奇人生，看完只想说这副本狗都不玩。",
-          "origin": "林少帅的人生副本系列，素材来自 @你的恋爱副本 @人生副本档案馆，主打恶趣味和猎奇。",
-          "usage": "评论区自嘲：“这种副本为什么还要给我推荐”。",
-          "why": "AI 猎奇故事 + 重口味尴尬现场，越嫌弃越想看。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "痒痒盘梗 · 12月22日 16:38",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "玩手机是什么梗？",
+          "origin": "来自「痒痒盘梗」的 72 小时新视频，原文案：玩手机是什么梗？",
+          "usage": "在评论区接「玩手机是什么梗？」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（痒痒盘梗）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
+            "玩手机",
+            "梗",
+            "两眼一睁就是玩手机",
             "抽象",
-            "猎奇",
-            "人生副本",
-            "真实还原",
-            "逆天"
+            "搞笑"
           ],
-          "aliases": [
-            "史袅屁",
-            "AI人生副本"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "原视频 · 林少帅解说",
-              "url": "https://www.douyin.com/video/7716857428667617125"
+              "label": "原视频 · 痒痒盘梗",
+              "url": "https://www.douyin.com/video/7722044902401461530"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "痒痒盘梗 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAwSkiCKgX2rdadsadfvArG-wJd9BB6O6wixxR8028uwvZ31nHUZUjAiuamFIwx55J"
             }
           ]
         },
         {
-          "id": "lin-200chou",
-          "title": "资产过200抽的先生",
+          "id": "7722059945453128979",
+          "title": "会不会太有坟围感了一点啊",
           "status": "fresh",
-          "first_seen": "2026-12-12",
-          "first_seen_text": "林少帅解说 · 12月中旬",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "把原神抽卡讲成华尔街投资：采访一位“资产过 200 抽”的先生，他说要把全部抽数投资给至冬的“Anastasya”。",
-          "origin": "林少帅的《原神》至冬/冰之女皇二创，用财经采访的口吻聊抽卡。",
-          "usage": "抽卡前在评论区玩：“我已全仓 Anastasya”“资产过200抽”。",
-          "why": "用“投资”“全仓”“资产过200抽”这些金融词一本正经地聊抽卡，太能装了。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗判官团 · 12月22日 17:36",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "会不会太有坟围感了一点啊",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：会不会太有坟围感了一点啊",
+          "usage": "在评论区接「会不会太有坟围感了一点啊」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "投资",
-            "天才交易员",
-            "原神",
-            "至冬",
-            "华尔街"
+            "大叶百合",
+            "澳洲草树",
+            "植物",
+            "冷知识",
+            "万万没想到"
           ],
-          "aliases": [
-            "今天采访了一名资产过200抽的先生",
-            "Anastasya"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "抖音搜索 · 今天采访了一名资产过200抽的先生",
-              "url": "https://www.douyin.com/search/%E4%BB%8A%E5%A4%A9%E9%87%87%E8%AE%BF%E4%BA%86%E4%B8%80%E5%90%8D%E8%B5%84%E4%BA%A7%E8%BF%87200%E6%8A%BD%E7%9A%84%E5%85%88%E7%94%9F"
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7722059945453128979"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
             }
           ]
         },
         {
-          "id": "lin-fengchuan-dinner-2",
-          "title": "《丰川家的晚餐》第二话连载提醒",
+          "id": "7722058655109041462",
+          "title": "突然有点英伦情了",
           "status": "fresh",
-          "first_seen": "2026-12-10",
-          "first_seen_text": "林少帅解说 · 12月中旬",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "丰川家晚餐第二话连载提醒，MyGO 同人抽象漫画又更新了；祥子继续在晚餐桌边整活。",
-          "origin": "林少帅 MyGO 同人《丰川家的晚餐》连载相关视频。",
-          "usage": "MyGO 粉丝在评论区接“已追更”“今天吃啥”。",
-          "why": "把 MyGO 角色放进餐桌连续剧，日常又离谱。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗判官团 · 12月22日 17:31",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "突然有点英伦情了",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：突然有点英伦情了",
+          "usage": "在评论区接「突然有点英伦情了」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "丰川祥子",
-            "bangdream",
-            "avemujica",
-            "疯狂星期四",
-            "漫画"
+            "英国",
+            "禁烟",
+            "二手烟",
+            "吸烟有害健康"
           ],
-          "aliases": [
-            "以防你不知道",
-            "丰川家的晚餐"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "抖音搜索 · 以防你不知道 今天丰川家的晚餐第二话连载",
-              "url": "https://www.douyin.com/search/%E4%BB%A5%E9%98%B2%E4%BD%A0%E4%B8%8D%E7%9F%A5%E9%81%93%20%E4%BB%8A%E5%A4%A9%E4%B8%B0%E5%B7%9D%E5%AE%B6%E7%9A%84%E6%99%9A%E9%A4%90%E7%AC%AC%E4%BA%8C%E8%AF%9D%E8%BF%9E%E8%BD%BD"
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7722058655109041462"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
             }
           ]
         },
         {
-          "id": "buneng-mada",
-          "title": "不能骂我呀",
+          "id": "7722027681113591074",
+          "title": "什么叫出门遛狗不带狗啊俊凯！",
           "status": "fresh",
-          "first_seen": "2026-11-28",
-          "first_seen_text": "11月底起被配音二创刷屏",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "带点撒娇和耍赖的“你不能骂我呀”被剪成佐助、永雏塔菲、迪迦等配音二创，评论区人人都在装无辜。",
-          "origin": "11 月底起在抖音刷屏的台词二创，常见 #火影忍者 #永雏塔菲 #侃爷 等配音版本；12 月仍有梗百科在解释。",
-          "usage": "被吐槽时回一句“你不能骂我呀”，或者给角色配上这句台词。",
-          "why": "明明在耍赖还理直气壮，配上动漫/抽象名人声音特别欠揍。",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗判官团 · 12月22日 15:31",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "什么叫出门遛狗不带狗啊俊凯！",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：什么叫出门遛狗不带狗啊俊凯！",
+          "usage": "在评论区接「什么叫出门遛狗不带狗啊俊凯！」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "配音",
-            "火影忍者",
-            "永雏塔菲",
-            "抽象"
+            "王俊凯",
+            "好好生活",
+            "遛狗",
+            "遛狗不带狗"
           ],
-          "aliases": [
-            "你不能骂我呀"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "抖音搜索 · 你不能骂我呀 是什么梗",
-              "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%8D%E8%83%BD%E9%AA%82%E6%88%91%E5%91%80%20%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7722027681113591074"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
             }
           ]
         },
         {
-          "id": "xuesu",
-          "title": "学酥",
-          "status": "revived",
-          "first_seen": "2026-11-15",
-          "first_seen_text": "11月中旬起刷屏 · 老词回潮",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "介于学霸和学渣之间的“学酥”：一捏就成形，一松手就掉渣——家长盯一下还行，不盯就散成一盘沙。",
-          "origin": "11 月中旬起在短视频平台密集刷屏的老词回潮：形容看似像学霸、实则基础不稳、全靠临时抱佛脚的学生。",
-          "usage": "自嘲学习状态：“我就是学酥，捏一捏还成型，一松手就掉渣”。",
-          "why": "学渣/学霸都不够形容，家长一捏就懂，太真实。",
+          "id": "7722014716213693746",
+          "title": "这下好了这下坏了干脆面要变成泡面了",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗判官团 · 12月22日 14:40",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "这下好了这下坏了干脆面要变成泡面了",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：这下好了这下坏了干脆面要变成泡面了",
+          "usage": "在评论区接「这下好了这下坏了干脆面要变成泡面了」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
           "confidence": "high",
           "tags": [
-            "学生",
-            "学习",
-            "回潮",
-            "家长"
+            "浣熊",
+            "小动物们能有多治愈",
+            "可爱",
+            "捣乱"
           ],
-          "aliases": [
-            "学酥是什么",
-            "捏一捏还能成型"
-          ],
+          "aliases": [],
           "sources": [
             {
-              "label": "抖音搜索 · 学酥 是什么梗",
-              "url": "https://www.douyin.com/search/%E5%AD%A6%E9%85%A5%20%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7722014716213693746"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
+            }
+          ]
+        },
+        {
+          "id": "7721960394356444426",
+          "title": "隔着屏幕都能感觉到被冒犯吧",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗判官团 · 12月22日 11:10",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "隔着屏幕都能感觉到被冒犯吧",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：隔着屏幕都能感觉到被冒犯吧",
+          "usage": "在评论区接「隔着屏幕都能感觉到被冒犯吧」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "rapper",
+            "追星",
+            "内耗"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7721960394356444426"
+            },
+            {
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
+            }
+          ]
+        },
+        {
+          "id": "7721723484807728411",
+          "title": "谁看了不说一句又龙麦了...",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗判官团 · 12月21日 19:50",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "谁看了不说一句又龙麦了...",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：谁看了不说一句又龙麦了...",
+          "usage": "在评论区接「谁看了不说一句又龙麦了...」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "星光大赏",
+            "骄阳似我",
+            "宋威龙",
+            "赵今麦"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7721723484807728411"
+            },
+            {
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
+            }
+          ]
+        },
+        {
+          "id": "7721702624583601418",
+          "title": "演唱会要是碰到这样的人真的很坏心情",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗判官团 · 12月21日 18:29",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "演唱会要是碰到这样的人真的很坏心情",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：演唱会要是碰到这样的人真的很坏心情",
+          "usage": "在评论区接「演唱会要是碰到这样的人真的很坏心情」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "演唱会",
+            "歌迷",
+            "幸福者退让原则"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7721702624583601418"
+            },
+            {
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
+            }
+          ]
+        },
+        {
+          "id": "7721656148134251811",
+          "title": "很久没看到这么酣畅淋漓的胡闹大舞台了！",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗判官团 · 12月21日 15:29",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "很久没看到这么酣畅淋漓的胡闹大舞台了！",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：很久没看到这么酣畅淋漓的胡闹大舞台了！",
+          "usage": "在评论区接「很久没看到这么酣畅淋漓的胡闹大舞台了！」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "周深",
+            "星光大赏",
+            "乱成一锅粥",
+            "搞笑"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7721656148134251811"
+            },
+            {
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
+            }
+          ]
+        },
+        {
+          "id": "7721607382324890921",
+          "title": "江苏卫视你说你干嘛！全世界都要知道侯明昊泪点低了！",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗判官团 · 12月21日 12:20",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "江苏卫视你说你干嘛！全世界都要知道侯明昊泪点低了！",
+          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：江苏卫视你说你干嘛！全世界都要知道侯明昊泪点低了！",
+          "usage": "在评论区接「江苏卫视你说你干嘛！全世界都要知道侯明昊泪点低了！」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "侯明昊",
+            "泪点很高的人",
+            "江苏卫视跨年",
+            "爱哭"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗判官团",
+              "url": "https://www.douyin.com/video/7721607382324890921"
+            },
+            {
+              "label": "热梗判官团 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
+            }
+          ]
+        },
+        {
+          "id": "7722446797846646054",
+          "title": "大家会有这个瞬间吗",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "热梗小丸子 · 12月23日 18:37",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "大家会有这个瞬间吗",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：大家会有这个瞬间吗",
+          "usage": "在评论区接「大家会有这个瞬间吗」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "父母",
+            "娱乐评论大赏"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7722446797846646054"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7722403671807511858",
+          "title": "该怎么和你形容鱼冻的美味",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "热梗小丸子 · 12月23日 15:50",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "该怎么和你形容鱼冻的美味",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：该怎么和你形容鱼冻的美味",
+          "usage": "在评论区接「该怎么和你形容鱼冻的美味」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "鱼冻",
+            "南方",
+            "美食",
+            "万万没想到",
+            "红烧鱼"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7722403671807511858"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7722359087438040360",
+          "title": "这种杏鲍菇小猫最嫩了",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "热梗小丸子 · 12月23日 12:57",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "这种杏鲍菇小猫最嫩了",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：这种杏鲍菇小猫最嫩了",
+          "usage": "在评论区接「这种杏鲍菇小猫最嫩了」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "小猫",
+            "毛孩子",
+            "可爱",
+            "萌物"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7722359087438040360"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7722036424920321320",
+          "title": "原来甄嬛传里的汤婆子真的有啊",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗小丸子 · 12月22日 16:05",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "原来甄嬛传里的汤婆子真的有啊",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：原来甄嬛传里的汤婆子真的有啊",
+          "usage": "在评论区接「原来甄嬛传里的汤婆子真的有啊」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "冬天",
+            "保暖",
+            "万万没想到",
+            "过冬神器"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7722036424920321320"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7721974486064549147",
+          "title": "你是说气温低到把沐浴露都冻成史莱姆了？",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "热梗小丸子 · 12月22日 12:04",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "你是说气温低到把沐浴露都冻成史莱姆了？",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：你是说气温低到把沐浴露都冻成史莱姆了？",
+          "usage": "在评论区接「你是说气温低到把沐浴露都冻成史莱姆了？」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "广东",
+            "降温",
+            "沐浴露",
+            "万万没想到",
+            "搞笑"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7721974486064549147"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7721701412312255763",
+          "title": "超合格的代言人啊",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗小丸子 · 12月21日 18:25",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "超合格的代言人啊",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：超合格的代言人啊",
+          "usage": "在评论区接「超合格的代言人啊」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "鞠婧祎",
+            "星光大赏",
+            "苏绿夏",
+            "阿黛"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7721701412312255763"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7721665382955748658",
+          "title": "npc：不白来，都不白来",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "热梗小丸子 · 12月21日 16:05",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "npc：不白来，都不白来",
+          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：npc：不白来，都不白来",
+          "usage": "在评论区接「npc：不白来，都不白来」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "横店影视城",
+            "npc",
+            "若曦四爷",
+            "万万没想到",
+            "搞笑"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 热梗小丸子",
+              "url": "https://www.douyin.com/video/7721665382955748658"
+            },
+            {
+              "label": "热梗小丸子 · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
+            }
+          ]
+        },
+        {
+          "id": "7722473614390232681",
+          "title": "当我和闺蜜展示6G网速",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "静皇a（网速姐） · 12月23日 20:21",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "当我和闺蜜展示6G网速",
+          "origin": "来自「静皇a（网速姐）」的 72 小时新视频，原文案：当我和闺蜜展示6G网速",
+          "usage": "在评论区接「当我和闺蜜展示6G网速」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（静皇a（网速姐））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "礼成",
+            "大点赞时代",
+            "北方的狼族",
+            "埃及",
+            "慌啥子嘛"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 静皇a（网速姐）",
+              "url": "https://www.douyin.com/video/7722473614390232681"
+            },
+            {
+              "label": "静皇a（网速姐） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAqZoUCJYQPhdC5pytCTUAWbtDz-1iL_owxqnSiKhhUc4zmj1YnhPW6JgIFiK6TbEn"
+            }
+          ]
+        },
+        {
+          "id": "7721602328125672554",
+          "title": "当我和闺蜜展示6G网速",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "静皇a（网速姐） · 12月21日 12:00",
+          "added_at": "2026-12-23T22:48:42+08:00",
+          "summary": "当我和闺蜜展示6G网速",
+          "origin": "来自「静皇a（网速姐）」的 72 小时新视频，原文案：当我和闺蜜展示6G网速",
+          "usage": "在评论区接「当我和闺蜜展示6G网速」，或者配同款视频/文案。",
+          "why": "来自你点名的同类梗源（静皇a（网速姐））的新梗；看原视频判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "诛仙台",
+            "北方的狼族",
+            "mj",
+            "校园",
+            "玩梗"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "原视频 · 静皇a（网速姐）",
+              "url": "https://www.douyin.com/video/7721602328125672554"
+            },
+            {
+              "label": "静皇a（网速姐） · 主页",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAqZoUCJYQPhdC5pytCTUAWbtDz-1iL_owxqnSiKhhUc4zmj1YnhPW6JgIFiK6TbEn"
             }
           ]
         },
@@ -615,8 +1483,8 @@
           "title": "冬至·葡萄成熟时",
           "status": "revived",
           "first_seen": "2026-12-22",
-          "first_seen_text": "每年冬至固定“解冻” · 12月22日冬至",
-          "added_at": "2026-12-23T22:26:26+08:00",
+          "first_seen_text": "12月22日冬至 · 每年固定解冻",
+          "added_at": "2026-12-23T22:48:42+08:00",
           "summary": "每年冬至“解冻”的《葡萄成熟时》：陈奕迅唱“差不多冬至，一早一晚还是有雨”，网友把它叫“电子汤圆/冬至之歌”。",
           "origin": "每年冬至前后都会复活的固定梗：陈奕迅《葡萄成熟时》的歌词应景，被剪成陪伴、思念、年度等待主题。",
           "usage": "冬至发朋友圈/视频配《葡萄成熟时》；评论区接“差不多冬至”。",
@@ -639,43 +1507,8 @@
               "url": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%20%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6"
             },
             {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
-            }
-          ]
-        },
-        {
-          "id": "dongbei-jilin",
-          "title": "东北吉林童话",
-          "status": "revived",
-          "first_seen": "2026-11-01",
-          "first_seen_text": "11月起在抖音抽象圈流行",
-          "added_at": "2026-12-23T22:26:26+08:00",
-          "summary": "东北短剧的抽象名场面：一言不合就慢动作、怼脸、念黑神话式台词，像童话又像黑帮片。",
-          "origin": "11 月起抖音抽象圈的东北短剧二创，常配《黑神话：悟空》配乐，网友把它称作“东北吉林童话”/“辽斋”。",
-          "usage": "看到东北口音+慢动作的日常视频，评论区接“吉林童话”“一集入坑”。",
-          "why": "土味短剧+史诗配乐的双重反差，越严肃越好笑。",
-          "confidence": "high",
-          "tags": [
-            "东北",
-            "抽象",
-            "慢动作",
-            "黑神话",
-            "辽斋"
-          ],
-          "aliases": [
-            "吉林童话",
-            "东北版吉林童话",
-            "辽斋"
-          ],
-          "sources": [
-            {
-              "label": "抖音搜索 · 东北吉林童话",
-              "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E5%90%89%E6%9E%97%E7%AB%A5%E8%AF%9D"
-            },
-            {
-              "label": "林少帅解说 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
+              "label": "抖音搜索 · 葡萄成熟时",
+              "url": "https://www.douyin.com/search/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6"
             }
           ]
         }

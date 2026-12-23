@@ -7,6 +7,7 @@
   const countLabel = document.getElementById('countLabel');
   const toastEl = document.getElementById('toast');
   const refreshBtn = document.getElementById('refreshBtn');
+  const nextBatchBtn = document.getElementById('nextBatchBtn');
   const installBtn = document.getElementById('installBtn');
   const statCount = document.getElementById('statCount');
   const statUpdated = document.getElementById('statUpdated');
@@ -18,7 +19,9 @@
     revived: { label: '回潮', className: 'revived' }
   };
 
-  const state = { feed: null, items: [], filter: 'all', query: '', initialLoad: true };
+  const BATCH_SIZE = 20;
+  const BATCH_STORAGE_KEY = 'gengradar_shown_batches_v1';
+  const state = { feed: null, items: [], filter: 'all', query: '', batch: [], initialLoad: true };
   let deferredPrompt = null;
   let toastTimer = null;
 
@@ -63,6 +66,27 @@
       item.first_seen_text, item._channel,
       ...(item.tags || []), ...(item.aliases || [])
     ].join(' ').toLowerCase();
+  }
+
+  function pickBatch() {
+    const ids = state.items.map((item) => item.id);
+    let shown = [];
+    try { shown = JSON.parse(sessionStorage.getItem(BATCH_STORAGE_KEY) || '[]'); } catch (_) {}
+    if (!Array.isArray(shown)) shown = [];
+    shown = shown.filter((id) => ids.indexOf(id) >= 0);
+    let pool = state.items.filter((item) => shown.indexOf(item.id) < 0);
+    if (pool.length < Math.min(BATCH_SIZE, ids.length)) {
+      shown = [];
+      pool = state.items.slice();
+    }
+    for (let i = pool.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [pool[i], pool[j]] = [pool[j], pool[i]];
+    }
+    state.batch = pool.slice(0, BATCH_SIZE).map((item) => item.id);
+    try {
+      sessionStorage.setItem(BATCH_STORAGE_KEY, JSON.stringify(Array.from(new Set(shown.concat(state.batch)))));
+    } catch (_) {}
   }
 
   function cardHtml(item, index) {
@@ -116,14 +140,22 @@
   function renderFeed() {
     if (!state.feed) return;
     const q = state.query.trim().toLowerCase();
-    const visible = state.items.filter((item) => {
-      if (state.filter !== 'all' && item.status !== state.filter) return false;
-      if (q && !itemSearchText(item).includes(q)) return false;
-      return true;
-    });
+    const isDefault = state.filter === 'all' && !q;
+    let visible;
+    if (isDefault) {
+      if (!state.batch.length) pickBatch();
+      const chosen = new Set(state.batch);
+      visible = state.items.filter((item) => chosen.has(item.id));
+    } else {
+      visible = state.items.filter((item) => {
+        if (state.filter !== 'all' && item.status !== state.filter) return false;
+        if (q && !itemSearchText(item).includes(q)) return false;
+        return true;
+      });
+    }
 
-    countLabel.textContent = state.filter === 'all' && !q
-      ? '共 ' + state.items.length + ' 条'
+    countLabel.textContent = isDefault
+      ? '本批 ' + visible.length + ' / 共 ' + state.items.length + ' 条'
       : '显示 ' + visible.length + ' / ' + state.items.length + ' 条';
 
     if (!state.feed.channels || !state.items.length) {
@@ -166,7 +198,7 @@
     return state.items.find((item) => item.id === id);
   }
 
-  async function loadFeed() {
+  async function loadFeed(newBatch = false) {
     refreshBtn.disabled = true;
     try {
       const response = await fetch('./data/feed.json?ts=' + Date.now(), { cache: 'no-store' });
@@ -178,12 +210,11 @@
         (channel.items || []).map((item) => Object.assign({}, item, { _channel: channel.name }))
       );
       try { localStorage.setItem('gengradar_feed_cache', JSON.stringify(feed)); } catch (_) {}
+      if (newBatch || !state.batch.length) pickBatch();
       renderStats();
       renderFeed();
       if (state.initialLoad) applyNewSinceLastVisit();
       state.initialLoad = false;
-      if (refreshBtn.dataset.hasLoaded) showToast('已刷新');
-      refreshBtn.dataset.hasLoaded = '1';
       return true;
     } catch (error) {
       let cached = null;
@@ -193,13 +224,14 @@
         state.items = cached.channels.flatMap((channel) =>
           (channel.items || []).map((item) => Object.assign({}, item, { _channel: channel.name }))
         );
+        if (newBatch || !state.batch.length) pickBatch();
         renderStats();
         renderFeed();
         showToast('网络不稳，显示的是上次缓存');
       } else {
         feedEl.innerHTML = '<div class="error-card"><strong>雷达暂时连不上</strong><p>检查一下网络，再点刷新试试。</p><button class="chip" type="button" id="retryBtn">再试一次</button></div>';
         const retry = document.getElementById('retryBtn');
-        if (retry) retry.addEventListener('click', loadFeed);
+        if (retry) retry.addEventListener('click', () => loadFeed(true));
       }
       return false;
     } finally {
@@ -268,7 +300,25 @@
     }
   });
 
-  refreshBtn.addEventListener('click', loadFeed);
+  async function loadNextBatch() {
+    state.filter = 'all';
+    state.query = '';
+    searchInput.value = '';
+    filtersEl.querySelectorAll('.chip').forEach((chip) => {
+      const active = chip.dataset.filter === 'all';
+      chip.classList.toggle('is-active', active);
+      chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    const ok = await loadFeed(true);
+    if (ok) {
+      showToast('换了一批，共 ' + Math.min(BATCH_SIZE, state.items.length) + ' 条');
+      const heading = document.querySelector('.feed-heading');
+      if (heading) window.scrollTo({ top: Math.max(0, heading.offsetTop - 58), behavior: 'smooth' });
+    }
+  }
+
+  refreshBtn.addEventListener('click', loadNextBatch);
+  if (nextBatchBtn) nextBatchBtn.addEventListener('click', loadNextBatch);
 
   window.addEventListener('beforeinstallprompt', (event) => {
     event.preventDefault();
@@ -304,7 +354,7 @@
     });
   }
 
-  loadFeed().then(() => {
+  loadFeed(true).then(() => {
     focusFromHash();
   });
 })();
