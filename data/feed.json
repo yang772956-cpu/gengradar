@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-23T23:28:06+08:00",
-  "last_checked_at": "2026-12-23T23:28:06+08:00",
+  "updated_at": "2026-12-23T23:30:12+08:00",
+  "last_checked_at": "2026-12-23T23:30:12+08:00",
   "next_check_at": "2026-12-24T09:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-23T23:28:06+08:00",
+      "updated_at": "2026-12-23T23:30:12+08:00",
       "items": [
         {
           "id": "bili-BV1hiUXzuEid",
