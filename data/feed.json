@@ -1,16 +1,44 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-23T23:01:09+08:00",
-  "last_checked_at": "2026-12-23T23:01:09+08:00",
+  "updated_at": "2026-12-23T23:02:25+08:00",
+  "last_checked_at": "2026-12-23T23:02:25+08:00",
   "next_check_at": "2026-12-24T09:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-23T23:01:09+08:00",
+      "updated_at": "2026-12-23T23:02:25+08:00",
       "items": [
+        {
+          "id": "bili-BV1EWSKzRESv",
+          "title": "MO梗百科74：王八壳子【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "B站 · knightframeRanie · 12月22日 09:48",
+          "added_at": "2026-12-23T23:02:25+08:00",
+          "summary": "MO梗百科74：王八壳子【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科74：王八壳子【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科74：王八壳子【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1EWSKzRESv"
+            },
+            {
+              "label": "B站搜索 · MO梗百科74：王八壳子【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9174%EF%BC%9A%E7%8E%8B%E5%85%AB%E5%A3%B3%E5%AD%90%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
         {
           "id": "bili-BV1bdUQziEjG",
           "title": "被叫「大肥鱼」的 AI，到底是什么梗",
