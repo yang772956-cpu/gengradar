@@ -1,16 +1,125 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-23T22:04:37+08:00",
-  "last_checked_at": "2026-12-23T22:04:37+08:00",
+  "updated_at": "2026-12-23T22:13:23+08:00",
+  "last_checked_at": "2026-12-23T22:13:23+08:00",
   "next_check_at": "2026-12-24T09:00:00+08:00",
   "edition": "试运行",
   "channels": [
     {
       "id": "memes",
       "name": "网络热梗",
-      "updated_at": "2026-12-23T22:04:37+08:00",
-      "items": []
+      "updated_at": "2026-12-23T22:13:23+08:00",
+      "items": [
+        {
+          "id": "baitang-challenge",
+          "title": "挑战吃饭时拜堂不被发现",
+          "status": "fresh",
+          "first_seen": "2026-12-22",
+          "first_seen_text": "12月22日登上抖音挑战榜 TOP6（806.0万）",
+          "added_at": "2026-12-23T22:13:23+08:00",
+          "summary": "吃饭时突然和身边的闺蜜/朋友一本正经“一拜天地”，还要装没被发现，结束时来一句“礼成”。",
+          "origin": "这是抖音挑战榜上的新整活：大学生、东北甜妹和闺蜜把饭局变成婚礼现场，做足拜堂动作、配《一拜天地》或“礼成”的 BGM；二创还出了原神角色、情侣等版本。",
+          "usage": "跟朋友吃饭时突然来一句“一拜天地”，或者拍视频挑战“偷偷拜堂不被发现”，最后喊“礼成”。常见文案：挑战和闺蜜吃饭偷偷拜堂不被发现。",
+          "why": "日常饭桌和婚礼拜堂的荒诞错位；旁边人一脸懵、主角憋笑装正经，就是笑点。",
+          "confidence": "high",
+          "tags": [
+            "抖音挑战榜",
+            "抽象整活",
+            "饭搭子",
+            "一拜天地"
+          ],
+          "aliases": [
+            "吃饭拜堂",
+            "偷偷拜堂不被发现",
+            "礼成",
+            "一拜天地",
+            "东北甜妹"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 挑战吃饭时拜堂不被发现（实拍二创）",
+              "url": "https://www.douyin.com/search/%E6%8C%91%E6%88%98%E5%90%83%E9%A5%AD%E6%97%B6%E6%8B%9C%E5%A0%82%E4%B8%8D%E8%A2%AB%E5%8F%91%E7%8E%B0"
+            },
+            {
+              "label": "okdata · 抖音挑战榜（12月23日 TOP6）",
+              "url": "https://okdata.online/zh/tools/hot-search/douyin/challenges/"
+            }
+          ]
+        },
+        {
+          "id": "xuanzhuan-yi-xiaomao",
+          "title": "我被旋转椅恶魔小猫盯上了",
+          "status": "fresh",
+          "first_seen": "2026-12-23",
+          "first_seen_text": "12月23日冲上抖音热榜 TOP37（776.9万）",
+          "added_at": "2026-12-23T22:13:23+08:00",
+          "summary": "一只小猫坐在旋转椅上慢慢转过来，配上反派经典台词“well well well”，像电影终极 Boss 登场。",
+          "origin": "抖音热榜上的新玩法：给自家猫拍一段坐转椅慢慢转过身的镜头，配反派低音 BGM 和“well well well”台词，再配文案“我被旋转椅恶魔小猫盯上了”。12月23日相关视频 12 小时内冲上热榜 TOP37（776.9万）。",
+          "usage": "拍猫（或狗）坐在转椅上缓缓转过来的视频，配反派台词“well well well”和低音 BGM，文案写“我被旋转椅恶魔小猫盯上了”。",
+          "why": "猫的天然压迫感加上转椅慢镜头，一秒变电影反派；评论区还会接“有屁快放，别装神弄鬼”。",
+          "confidence": "high",
+          "tags": [
+            "猫猫狗狗",
+            "反派登场",
+            "wellwellwell",
+            "抽象整活"
+          ],
+          "aliases": [
+            "wellwellwell",
+            "well well well",
+            "旋转椅恶魔小猫",
+            "反派旋转椅",
+            "邪恶小猫"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 旋转椅恶魔小猫（大量实拍二创）",
+              "url": "https://www.douyin.com/search/%E6%88%91%E8%A2%AB%E6%97%8B%E8%BD%AC%E6%A4%85%E6%81%B6%E9%AD%94%E5%B0%8F%E7%8C%AB%E7%9B%AF%E4%B8%8A%E4%BA%86"
+            },
+            {
+              "label": "okdata · 抖音热榜（12月23日 TOP37）",
+              "url": "https://okdata.online/zh/tools/hot-search/douyin/"
+            }
+          ]
+        },
+        {
+          "id": "tuan-tuan-zangai",
+          "title": "一条小团团版葬爱家族",
+          "status": "fresh",
+          "first_seen": "2026-12-21",
+          "first_seen_text": "两天前登上抖音热榜（866.4万）",
+          "added_at": "2026-12-23T22:13:23+08:00",
+          "summary": "一条小团团和皮皮朱在直播里搞“葬爱家族”团建：非主流头套、QQ 空间伤感语录、古早网络歌曲，带起一轮非主流文艺复兴。",
+          "origin": "抖音热榜两天前的热点：一条小团团与皮皮朱直播时的“葬爱家族”非主流造型互动被剪成切片，出现《我不是点的抖音吗怎么来到QQ空间了》《一条小团团版葬爱家族重出江湖》等标题，并被大量账号二创。",
+          "usage": "换回杀马特头像和火星文，配“孤独是我的常态”这类 QQ 空间伤感文案，自称葬爱家族；评论区常见“我不是点的抖音吗怎么来到QQ空间了”。",
+          "why": "千禧年杀马特/非主流的集体回忆，加上主播一本正经土味营业和熟人互损，越尴尬越好笑。",
+          "confidence": "high",
+          "tags": [
+            "直播切片",
+            "非主流",
+            "QQ空间",
+            "文艺复兴"
+          ],
+          "aliases": [
+            "葬爱家族",
+            "杀马特",
+            "孤独是我的常态",
+            "我不是点的抖音吗怎么来到QQ空间了",
+            "皮皮朱"
+          ],
+          "sources": [
+            {
+              "label": "抖音搜索 · 一条小团团版葬爱家族（二创切片）",
+              "url": "https://www.douyin.com/search/%E4%B8%80%E6%9D%A1%E5%B0%8F%E5%9B%A2%E5%9B%A2%E7%89%88%E8%91%AC%E7%88%B1%E5%AE%B6%E6%97%8F"
+            },
+            {
+              "label": "okdata · 抖音热榜（12月23日）",
+              "url": "https://okdata.online/zh/tools/hot-search/douyin/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
