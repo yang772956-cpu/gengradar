@@ -76,8 +76,9 @@
     shown = shown.filter((id) => ids.indexOf(id) >= 0);
     let pool = state.items.filter((item) => shown.indexOf(item.id) < 0);
     if (pool.length < Math.min(BATCH_SIZE, ids.length)) {
-      shown = [];
-      pool = state.items.slice();
+      const current = new Set(state.batch);
+      shown = state.batch.slice();
+      pool = state.items.filter((item) => !current.has(item.id));
     }
     for (let i = pool.length - 1; i > 0; i -= 1) {
       const j = Math.floor(Math.random() * (i + 1));
