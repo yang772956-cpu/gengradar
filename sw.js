@@ -1,8 +1,8 @@
-const CACHE = 'gengradar-v1';
+const CACHE = 'gengradar-v2';
 const SHELL = [
   './',
   './index.html',
-  './styles.css?v=1',
+  './styles.css?v=2',
   './app.js?v=1',
   './manifest.webmanifest',
   './icons/icon-192.png',
