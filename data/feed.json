@@ -1,16 +1,72 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-25T17:00:36+08:00",
-  "last_checked_at": "2026-12-25T17:00:36+08:00",
+  "updated_at": "2026-12-25T17:41:49+08:00",
+  "last_checked_at": "2026-12-25T17:41:49+08:00",
   "next_check_at": "2026-12-26T09:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-25T17:00:36+08:00",
+      "updated_at": "2026-12-25T17:41:49+08:00",
       "items": [
+        {
+          "id": "bili-BV1tMSMzCEgb",
+          "title": "十万个梗百科：各地人嘎后叫什么？ #地狱笑话  #谐音梗 #梗百科",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 十万个梗百科-本人 · 12月25日 17:29",
+          "added_at": "2026-12-25T17:31:42+08:00",
+          "summary": "十万个梗百科：各地人嘎后叫什么？ #地狱笑话  #谐音梗 #梗百科",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：十万个梗百科：各地人嘎后叫什么？ #地狱笑话  #谐音梗 #梗百科",
+          "usage": "在评论区接「十万个梗百科：各地人嘎后叫什么？ #地狱笑话  #谐音梗 #梗百科」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1tMSMzCEgb"
+            },
+            {
+              "label": "B站搜索 · 十万个梗百科：各地人嘎后叫什么？ #地狱笑话  #谐音梗 #梗百科",
+              "url": "https://search.bilibili.com/all?keyword=%E5%8D%81%E4%B8%87%E4%B8%AA%E6%A2%97%E7%99%BE%E7%A7%91%EF%BC%9A%E5%90%84%E5%9C%B0%E4%BA%BA%E5%98%8E%E5%90%8E%E5%8F%AB%E4%BB%80%E4%B9%88%EF%BC%9F%20%23%E5%9C%B0%E7%8B%B1%E7%AC%91%E8%AF%9D%20%20%23%E8%B0%90%E9%9F%B3%E6%A2%97%20%23%E6%A2%97%E7%99%BE%E7%A7%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Y5STzSEnr",
+          "title": "“当里昂救艾达时忍不住豪了一把...”是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 梦见云生 · 12月25日 17:04",
+          "added_at": "2026-12-25T17:31:42+08:00",
+          "summary": "“当里昂救艾达时忍不住豪了一把...”是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：“当里昂救艾达时忍不住豪了一把...”是什么梗？",
+          "usage": "在评论区接「“当里昂救艾达时忍不住豪了一把...”是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Y5STzSEnr"
+            },
+            {
+              "label": "B站搜索 · “当里昂救艾达时忍不住豪了一把...”是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E2%80%9C%E5%BD%93%E9%87%8C%E6%98%82%E6%95%91%E8%89%BE%E8%BE%BE%E6%97%B6%E5%BF%8D%E4%B8%8D%E4%BD%8F%E8%B1%AA%E4%BA%86%E4%B8%80%E6%8A%8A...%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
         {
           "id": "bili-BV171STzbEbt",
           "title": "“吴一把”是什么梗",
