@@ -1,16 +1,520 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-24T23:27:16+08:00",
-  "last_checked_at": "2026-12-24T23:27:16+08:00",
-  "next_check_at": "2026-12-25T09:00:00+08:00",
+  "updated_at": "2026-12-25T17:00:36+08:00",
+  "last_checked_at": "2026-12-25T17:00:36+08:00",
+  "next_check_at": "2026-12-26T09:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-24T23:27:16+08:00",
+      "updated_at": "2026-12-25T17:00:36+08:00",
       "items": [
+        {
+          "id": "bili-BV171STzbEbt",
+          "title": "“吴一把”是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 七猫馆馆 · 12月25日 16:47",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "“吴一把”是什么梗",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：“吴一把”是什么梗",
+          "usage": "在评论区接「“吴一把”是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV171STzbEbt"
+            },
+            {
+              "label": "B站搜索 · “吴一把”是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E2%80%9C%E5%90%B4%E4%B8%80%E6%8A%8A%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1pBSTzPE2U",
+          "title": "MO梗百科77：空中哨戒炮&拉史机【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · knightframeRanie · 12月25日 16:15",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "MO梗百科77：空中哨戒炮&拉史机【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科77：空中哨戒炮&拉史机【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科77：空中哨戒炮&拉史机【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1pBSTzPE2U"
+            },
+            {
+              "label": "B站搜索 · MO梗百科77：空中哨戒炮&拉史机【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9177%EF%BC%9A%E7%A9%BA%E4%B8%AD%E5%93%A8%E6%88%92%E7%82%AE%26%E6%8B%89%E5%8F%B2%E6%9C%BA%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1y5SMzzEJF",
+          "title": "RDJ 是什么梗？【梗学堂】",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 梗学堂 · 12月25日 15:58",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "素材来源于网络，侵权联系删除\n\n\n\n本视频的内容只用于梗科普，不站任何立场，若内容有错处欢迎网友指正纠错",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：RDJ 是什么梗？【梗学堂】",
+          "usage": "在评论区接「RDJ 是什么梗？【梗学堂】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1y5SMzzEJF"
+            },
+            {
+              "label": "B站搜索 · RDJ 是什么梗？【梗学堂】",
+              "url": "https://search.bilibili.com/all?keyword=RDJ%20%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E3%80%90%E6%A2%97%E5%AD%A6%E5%A0%82%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1W5SMzzEDk",
+          "title": "xx似了十年是什么梗，熊大到底怎么了",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 银白笙 · 12月25日 15:43",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "xx似了十年是什么梗，熊大到底怎么了",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：xx似了十年是什么梗，熊大到底怎么了",
+          "usage": "在评论区接「xx似了十年是什么梗，熊大到底怎么了」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1W5SMzzEDk"
+            },
+            {
+              "label": "B站搜索 · xx似了十年是什么梗，熊大到底怎么了",
+              "url": "https://search.bilibili.com/all?keyword=xx%E4%BC%BC%E4%BA%86%E5%8D%81%E5%B9%B4%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E7%86%8A%E5%A4%A7%E5%88%B0%E5%BA%95%E6%80%8E%E4%B9%88%E4%BA%86"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1QZSTznEmz",
+          "title": "【梗百科】兽潮战首是什么梗？薇斯纳开逮了？真的假的",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 仙舟联盟的社区事件簿 · 12月25日 15:03",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "【梗百科】兽潮战首是什么梗？薇斯纳开逮了？真的假的",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【梗百科】兽潮战首是什么梗？薇斯纳开逮了？真的假的",
+          "usage": "在评论区接「【梗百科】兽潮战首是什么梗？薇斯纳开逮了？真的假的」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1QZSTznEmz"
+            },
+            {
+              "label": "B站搜索 · 【梗百科】兽潮战首是什么梗？薇斯纳开逮了？真的假的",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91%E5%85%BD%E6%BD%AE%E6%88%98%E9%A6%96%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E8%96%87%E6%96%AF%E7%BA%B3%E5%BC%80%E9%80%AE%E4%BA%86%EF%BC%9F%E7%9C%9F%E7%9A%84%E5%81%87%E7%9A%84"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1cmSazNEeZ",
+          "title": "影之诗之神是什么梗【影之诗梗指南】",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · Kenbbbbbb · 12月25日 12:29",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "影之诗之神是什么梗【影之诗梗指南】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：影之诗之神是什么梗【影之诗梗指南】",
+          "usage": "在评论区接「影之诗之神是什么梗【影之诗梗指南】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1cmSazNEeZ"
+            },
+            {
+              "label": "B站搜索 · 影之诗之神是什么梗【影之诗梗指南】",
+              "url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E4%B9%8B%E8%AF%97%E4%B9%8B%E7%A5%9E%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%E3%80%90%E5%BD%B1%E4%B9%8B%E8%AF%97%E6%A2%97%E6%8C%87%E5%8D%97%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1ynSYzrEwe",
+          "title": "（补充）我们叫虚空是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 我的世界Cris · 12月25日 12:25",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "我们全部人都叫虚空（doge）",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：（补充）我们叫虚空是什么梗",
+          "usage": "在评论区接「（补充）我们叫虚空是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1ynSYzrEwe"
+            },
+            {
+              "label": "B站搜索 · （补充）我们叫虚空是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%EF%BC%88%E8%A1%A5%E5%85%85%EF%BC%89%E6%88%91%E4%BB%AC%E5%8F%AB%E8%99%9A%E7%A9%BA%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1oqSHzcEty",
+          "title": "1225是什么梗？【UT/DR梗指南】",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 233君GL · 12月25日 12:25",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "？！1225！？\n视频风格模仿@梗指南 \n部分素材来源于网络和@酥灿敲可爱 ，已获得授权使用",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：1225是什么梗？【UT/DR梗指南】",
+          "usage": "在评论区接「1225是什么梗？【UT/DR梗指南】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1oqSHzcEty"
+            },
+            {
+              "label": "B站搜索 · 1225是什么梗？【UT/DR梗指南】",
+              "url": "https://search.bilibili.com/all?keyword=1225%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E3%80%90UT/DR%E6%A2%97%E6%8C%87%E5%8D%97%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV164SYzqEt1",
+          "title": "“江南Style...”是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 梦见云生 · 12月25日 12:07",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "“江南Style...”是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：“江南Style...”是什么梗？",
+          "usage": "在评论区接「“江南Style...”是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV164SYzqEt1"
+            },
+            {
+              "label": "B站搜索 · “江南Style...”是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E2%80%9C%E6%B1%9F%E5%8D%97Style...%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1cFS8zbEu2",
+          "title": "【白给梗科普】严苛的训练几乎要了我的命是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · baigei梗科普 · 12月25日 12:00",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以观看原出处以及更多方面~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【白给梗科普】严苛的训练几乎要了我的命是什么梗？",
+          "usage": "在评论区接「【白给梗科普】严苛的训练几乎要了我的命是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1cFS8zbEu2"
+            },
+            {
+              "label": "B站搜索 · 【白给梗科普】严苛的训练几乎要了我的命是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%99%BD%E7%BB%99%E6%A2%97%E7%A7%91%E6%99%AE%E3%80%91%E4%B8%A5%E8%8B%9B%E7%9A%84%E8%AE%AD%E7%BB%83%E5%87%A0%E4%B9%8E%E8%A6%81%E4%BA%86%E6%88%91%E7%9A%84%E5%91%BD%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1qQS8zXEcN",
+          "title": "大唐第一双花红棍是什么梗【历史梗】",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 历史梗指南 · 12月25日 10:13",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "有什么想了解的历史梗，欢迎打在评论区。\n\n*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以多方搜索~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：大唐第一双花红棍是什么梗【历史梗】",
+          "usage": "在评论区接「大唐第一双花红棍是什么梗【历史梗】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1qQS8zXEcN"
+            },
+            {
+              "label": "B站搜索 · 大唐第一双花红棍是什么梗【历史梗】",
+              "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%94%90%E7%AC%AC%E4%B8%80%E5%8F%8C%E8%8A%B1%E7%BA%A2%E6%A3%8D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%E3%80%90%E5%8E%86%E5%8F%B2%E6%A2%97%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1cTSezgEAs",
+          "title": "【梗百科】“毁灭女士薇薇安”是什么梗，你们所有人都用着偷来的法厄同大人，现在你们必须归还…",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 仙舟联盟的社区事件簿 · 12月25日 10:03",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "【梗百科】“毁灭女士薇薇安”是什么梗，你们所有人都用着偷来的法厄同大人，现在你们必须归还！",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【梗百科】“毁灭女士薇薇安”是什么梗，你们所有人都用着偷来的法厄同大人，现在你们必须归还！",
+          "usage": "在评论区接「【梗百科】“毁灭女士薇薇安”是什么梗，你们所有人都用着偷来的法厄同大人，现在你们必须归还…」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1cTSezgEAs"
+            },
+            {
+              "label": "B站搜索 · 【梗百科】“毁灭女士薇薇安”是什么梗，你们所有人都用着偷来的法厄同大人，现在你们必须归还…",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91%E2%80%9C%E6%AF%81%E7%81%AD%E5%A5%B3%E5%A3%AB%E8%96%87%E8%96%87%E5%AE%89%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E4%BD%A0%E4%BB%AC%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E7%94%A8%E7%9D%80%E5%81%B7%E6%9D%A5%E7%9A%84%E6%B3%95%E5%8E%84%E5%90%8C%E5%A4%A7%E4%BA%BA%EF%BC%8C%E7%8E%B0%E5%9C%A8%E4%BD%A0%E4%BB%AC%E5%BF%85%E9%A1%BB%E5%BD%92%E8%BF%98%E2%80%A6"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1jaShzxEQT",
+          "title": "塔利亚平安夜80老蔡，川神发500sc承认cs不如塔姐！",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 虚空假面_9527 · 12月25日 07:15",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "塔利亚平安夜80老蔡，川神发500sc承认cs不如塔姐！新晋塔奴豪比喝完酒给塔醋刷礼物还帮塔蹦老头，老蔡问塔400个月钻粉是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：塔利亚平安夜80老蔡，川神发500sc承认cs不如塔姐！新晋塔奴豪比喝完酒给塔醋刷礼物还帮塔蹦老头，老蔡问塔400个月钻粉是什么梗？",
+          "usage": "在评论区接「塔利亚平安夜80老蔡，川神发500sc承认cs不如塔姐！」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1jaShzxEQT"
+            },
+            {
+              "label": "B站搜索 · 塔利亚平安夜80老蔡，川神发500sc承认cs不如塔姐！",
+              "url": "https://search.bilibili.com/all?keyword=%E5%A1%94%E5%88%A9%E4%BA%9A%E5%B9%B3%E5%AE%89%E5%A4%9C80%E8%80%81%E8%94%A1%EF%BC%8C%E5%B7%9D%E7%A5%9E%E5%8F%91500sc%E6%89%BF%E8%AE%A4cs%E4%B8%8D%E5%A6%82%E5%A1%94%E5%A7%90%EF%BC%81"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1RGS8zJE6R",
+          "title": "战斗！爽！是什么梗 ？",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 极客Geekbench · 12月25日 02:55",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以观看原出处以及更多方面~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：战斗！爽！是什么梗 ？",
+          "usage": "在评论区接「战斗！爽！是什么梗 ？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1RGS8zJE6R"
+            },
+            {
+              "label": "B站搜索 · 战斗！爽！是什么梗 ？",
+              "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E6%96%97%EF%BC%81%E7%88%BD%EF%BC%81%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%20%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1P9SbzeEsz",
+          "title": "文炫俊！",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 网友奚月遥 · 12月25日 02:39",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "文炫俊！ON:“转绿豆是什么梗？”然后带队友一计害三贤！看队友萨勒芬妮直接锐评:“这芬妮一看就不行啊，你应该早点R闪！”",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：文炫俊！ON:“转绿豆是什么梗？”然后带队友一计害三贤！看队友萨勒芬妮直接锐评:“这芬妮一看就不行啊，你应该早点R闪！”",
+          "usage": "在评论区接「文炫俊！」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1P9SbzeEsz"
+            },
+            {
+              "label": "B站搜索 · 文炫俊！",
+              "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E7%82%AB%E4%BF%8A%EF%BC%81"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV12bS8zBEHV",
+          "title": "Rust嘉豪是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 伽拉忒亚未完成 · 12月25日 02:08",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "我已经用Rust重写了我的DNA……",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：Rust嘉豪是什么梗？",
+          "usage": "在评论区接「Rust嘉豪是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV12bS8zBEHV"
+            },
+            {
+              "label": "B站搜索 · Rust嘉豪是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=Rust%E5%98%89%E8%B1%AA%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1YoS8zJEXw",
+          "title": "严苛的训练要命是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-25",
+          "first_seen_text": "B站 · 极客Geekbench · 12月25日 00:33",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以观看原出处以及更多方面~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：严苛的训练要命是什么梗",
+          "usage": "在评论区接「严苛的训练要命是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1YoS8zJEXw"
+            },
+            {
+              "label": "B站搜索 · 严苛的训练要命是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E4%B8%A5%E8%8B%9B%E7%9A%84%E8%AE%AD%E7%BB%83%E8%A6%81%E5%91%BD%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1ffS4znEi2",
+          "title": "最适合五条悟的小曲是什么，雨爱居然不是第一",
+          "status": "fresh",
+          "first_seen": "2026-12-24",
+          "first_seen_text": "B站 · 银白笙 · 12月24日 23:44",
+          "added_at": "2026-12-25T17:00:36+08:00",
+          "summary": "最适合五条悟的小曲是什么，雨爱居然不是第一",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：最适合五条悟的小曲是什么，雨爱居然不是第一",
+          "usage": "在评论区接「最适合五条悟的小曲是什么，雨爱居然不是第一」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1ffS4znEi2"
+            },
+            {
+              "label": "B站搜索 · 最适合五条悟的小曲是什么，雨爱居然不是第一",
+              "url": "https://search.bilibili.com/all?keyword=%E6%9C%80%E9%80%82%E5%90%88%E4%BA%94%E6%9D%A1%E6%82%9F%E7%9A%84%E5%B0%8F%E6%9B%B2%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%8C%E9%9B%A8%E7%88%B1%E5%B1%85%E7%84%B6%E4%B8%8D%E6%98%AF%E7%AC%AC%E4%B8%80"
+            }
+          ]
+        },
         {
           "id": "bili-BV1y8StzcED6",
           "title": "【白给梗科普】XX者康是什么梗？",
@@ -1804,398 +2308,6 @@
           ]
         },
         {
-          "id": "bili-BV1dSUyz4ESg",
-          "title": "【战雷梗百科】什么是“雷梗娘”？第30期",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 战雷梗百科 · 12月22日 22:42",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "(视频开头由即梦ai生成)\n\n本期视频耗资“极其巨大”！基本把up的积蓄快掏空了QAQ\n\noc原图是我自己画的，表情包是拿ai辅助生成的，所以你们随便怎么说都行\n\n配音是燃尽up电脑显存以及token花费数天训练出来的本地语音模型\n\n以后再也不用必剪上自带的配音了！（也就意味着之后的视频工作量将至少翻倍）\n\n所以，求求各位观众老爷们能不能多点点赞！让老夫回点",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【战雷梗百科】什么是“雷梗娘”？第30期",
-          "usage": "在评论区接「【战雷梗百科】什么是“雷梗娘”？第30期」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1dSUyz4ESg"
-            },
-            {
-              "label": "B站搜索 · 【战雷梗百科】什么是“雷梗娘”？第30期",
-              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%88%98%E9%9B%B7%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91%E4%BB%80%E4%B9%88%E6%98%AF%E2%80%9C%E9%9B%B7%E6%A2%97%E5%A8%98%E2%80%9D%EF%BC%9F%E7%AC%AC30%E6%9C%9F"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1tBUrzMEh5",
-          "title": "塔菲杜姆是什么梗，为什么说毁灭博士是个二次元",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 七猫馆馆 · 12月22日 21:30",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "塔菲杜姆是什么梗，为什么说毁灭博士是个二次元",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：塔菲杜姆是什么梗，为什么说毁灭博士是个二次元",
-          "usage": "在评论区接「塔菲杜姆是什么梗，为什么说毁灭博士是个二次元」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1tBUrzMEh5"
-            },
-            {
-              "label": "B站搜索 · 塔菲杜姆是什么梗，为什么说毁灭博士是个二次元",
-              "url": "https://search.bilibili.com/all?keyword=%E5%A1%94%E8%8F%B2%E6%9D%9C%E5%A7%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4%E6%AF%81%E7%81%AD%E5%8D%9A%E5%A3%AB%E6%98%AF%E4%B8%AA%E4%BA%8C%E6%AC%A1%E5%85%83"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1EdUrzdEoe",
-          "title": "复联五臭脚事件因何而起，根本没有这样的电影院",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 银白笙 · 12月22日 21:17",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "复联五臭脚事件因何而起，根本没有这样的电影院",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：复联五臭脚事件因何而起，根本没有这样的电影院",
-          "usage": "在评论区接「复联五臭脚事件因何而起，根本没有这样的电影院」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1EdUrzdEoe"
-            },
-            {
-              "label": "B站搜索 · 复联五臭脚事件因何而起，根本没有这样的电影院",
-              "url": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%94%E4%BA%94%E8%87%AD%E8%84%9A%E4%BA%8B%E4%BB%B6%E5%9B%A0%E4%BD%95%E8%80%8C%E8%B5%B7%EF%BC%8C%E6%A0%B9%E6%9C%AC%E6%B2%A1%E6%9C%89%E8%BF%99%E6%A0%B7%E7%9A%84%E7%94%B5%E5%BD%B1%E9%99%A2"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1f6UkzREJM",
-          "title": "三谋梗百科之为什么S19名将卡包性价比拉满！",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 三谋梗百科 · 12月22日 19:33",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "三谋梗百科之为什么S19名将卡包性价比拉满！",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：三谋梗百科之为什么S19名将卡包性价比拉满！",
-          "usage": "在评论区接「三谋梗百科之为什么S19名将卡包性价比拉满！」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1f6UkzREJM"
-            },
-            {
-              "label": "B站搜索 · 三谋梗百科之为什么S19名将卡包性价比拉满！",
-              "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%B0%8B%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E4%B8%BA%E4%BB%80%E4%B9%88S19%E5%90%8D%E5%B0%86%E5%8D%A1%E5%8C%85%E6%80%A7%E4%BB%B7%E6%AF%94%E6%8B%89%E6%BB%A1%EF%BC%81"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1RUUkzJEUU",
-          "title": "洛天依梗百科 EP.29｜「洛天依暗黑五部曲」是什么梗？",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 洛天依梗百科 · 12月22日 19:09",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "评论区有人问：洛天依暗黑五部曲是什么梗？\n\n这是音乐作者 ilem 在 2014–2015 年创作的五首歌：《今天没吃药》《僵尸舞》《怪物大暴走》《阴阳先生》《葬歌》，合称「黑暗五部曲」。\n\n五首歌连起来是一个僵尸小镇的故事：天依拿走了言和的药，言和停药后夜里变成僵尸，小镇上的人一个个变成僵尸；天依误入僵尸舞，最后被假扮阴阳先生的言和哄着喝下药，也变成了僵尸",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：洛天依梗百科 EP.29｜「洛天依暗黑五部曲」是什么梗？",
-          "usage": "在评论区接「洛天依梗百科 EP.29｜「洛天依暗黑五部曲」是什么梗？」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1RUUkzJEUU"
-            },
-            {
-              "label": "B站搜索 · 洛天依梗百科 EP.29｜「洛天依暗黑五部曲」是什么梗？",
-              "url": "https://search.bilibili.com/all?keyword=%E6%B4%9B%E5%A4%A9%E4%BE%9D%E6%A2%97%E7%99%BE%E7%A7%91%20EP.29%EF%BD%9C%E3%80%8C%E6%B4%9B%E5%A4%A9%E4%BE%9D%E6%9A%97%E9%BB%91%E4%BA%94%E9%83%A8%E6%9B%B2%E3%80%8D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1WaUkzwETG",
-          "title": "梗指南之加泰罗尼亚幽默小短剧是什么梗？",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 富哥们雨果 · 12月22日 18:41",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "梗指南之加泰罗尼亚幽默小短剧是什么梗？",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗指南之加泰罗尼亚幽默小短剧是什么梗？",
-          "usage": "在评论区接「梗指南之加泰罗尼亚幽默小短剧是什么梗？」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1WaUkzwETG"
-            },
-            {
-              "label": "B站搜索 · 梗指南之加泰罗尼亚幽默小短剧是什么梗？",
-              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97%E4%B9%8B%E5%8A%A0%E6%B3%B0%E7%BD%97%E5%B0%BC%E4%BA%9A%E5%B9%BD%E9%BB%98%E5%B0%8F%E7%9F%AD%E5%89%A7%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV11TUCzTE27",
-          "title": "MO梗百科75：WIFI,贴贴&独眼先锋【心灵终结梗百科】",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · knightframeRanie · 12月22日 18:28",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "MO梗百科75：WIFI,贴贴&独眼先锋【心灵终结梗百科】",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科75：WIFI,贴贴&独眼先锋【心灵终结梗百科】",
-          "usage": "在评论区接「MO梗百科75：WIFI,贴贴&独眼先锋【心灵终结梗百科】」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV11TUCzTE27"
-            },
-            {
-              "label": "B站搜索 · MO梗百科75：WIFI,贴贴&独眼先锋【心灵终结梗百科】",
-              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9175%EF%BC%9AWIFI%2C%E8%B4%B4%E8%B4%B4%26%E7%8B%AC%E7%9C%BC%E5%85%88%E9%94%8B%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1k3UCzeErU",
-          "title": "梗百科之“前瞻的前瞻”是什么梗",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 325学习指南 · 12月22日 18:05",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "2.0急急急急急急急急急急急急急急急急急急急急急急急急",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗百科之“前瞻的前瞻”是什么梗",
-          "usage": "在评论区接「梗百科之“前瞻的前瞻”是什么梗」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1k3UCzeErU"
-            },
-            {
-              "label": "B站搜索 · 梗百科之“前瞻的前瞻”是什么梗",
-              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E2%80%9C%E5%89%8D%E7%9E%BB%E7%9A%84%E5%89%8D%E7%9E%BB%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1yMUCziEQx",
-          "title": "梗百科之“伽马射线”是什么梗，因为在自己领域的排行榜赢不了，就直接研发伽马射线把自己变成…",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 晖光三彩观测站 · 12月22日 17:58",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "梗百科之“伽马射线”是什么梗，因为在自己领域的排行榜赢不了，就直接研发伽马射线把自己变成绿巨人，复联5致敬了这里",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗百科之“伽马射线”是什么梗，因为在自己领域的排行榜赢不了，就直接研发伽马射线把自己变成绿巨人，复联5致敬了这里",
-          "usage": "在评论区接「梗百科之“伽马射线”是什么梗，因为在自己领域的排行榜赢不了，就直接研发伽马射线把自己变成…」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1yMUCziEQx"
-            },
-            {
-              "label": "B站搜索 · 梗百科之“伽马射线”是什么梗，因为在自己领域的排行榜赢不了，就直接研发伽马射线把自己变成…",
-              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E2%80%9C%E4%BC%BD%E9%A9%AC%E5%B0%84%E7%BA%BF%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E5%9B%A0%E4%B8%BA%E5%9C%A8%E8%87%AA%E5%B7%B1%E9%A2%86%E5%9F%9F%E7%9A%84%E6%8E%92%E8%A1%8C%E6%A6%9C%E8%B5%A2%E4%B8%8D%E4%BA%86%EF%BC%8C%E5%B0%B1%E7%9B%B4%E6%8E%A5%E7%A0%94%E5%8F%91%E4%BC%BD%E9%A9%AC%E5%B0%84%E7%BA%BF%E6%8A%8A%E8%87%AA%E5%B7%B1%E5%8F%98%E6%88%90%E2%80%A6"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1ToSczoErc",
-          "title": "十万个梗库之：袁世凯行为 #偷  #无语 #胜利果实 #梗百科",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 十万个梗库 · 12月22日 17:29",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "十万个梗库之：袁世凯行为 #偷  #无语 #胜利果实 #梗百科",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：十万个梗库之：袁世凯行为 #偷  #无语 #胜利果实 #梗百科",
-          "usage": "在评论区接「十万个梗库之：袁世凯行为 #偷  #无语 #胜利果实 #梗百科」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1ToSczoErc"
-            },
-            {
-              "label": "B站搜索 · 十万个梗库之：袁世凯行为 #偷  #无语 #胜利果实 #梗百科",
-              "url": "https://search.bilibili.com/all?keyword=%E5%8D%81%E4%B8%87%E4%B8%AA%E6%A2%97%E5%BA%93%E4%B9%8B%EF%BC%9A%E8%A2%81%E4%B8%96%E5%87%AF%E8%A1%8C%E4%B8%BA%20%23%E5%81%B7%20%20%23%E6%97%A0%E8%AF%AD%20%23%E8%83%9C%E5%88%A9%E6%9E%9C%E5%AE%9E%20%23%E6%A2%97%E7%99%BE%E7%A7%91"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1tJU6zaEJV",
-          "title": "xQc大战AI是什么梗，为什么说AI把鬼变成了人",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 胡说观察社 · 12月22日 16:58",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "xQc大战AI是什么梗？一个出了名爱赌的主播，天天在直播间骂AI，骂着骂着真做出了游戏，还拿给老爸看。他是真转行，还是换了个东西上瘾？",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：xQc大战AI是什么梗，为什么说AI把鬼变成了人",
-          "usage": "在评论区接「xQc大战AI是什么梗，为什么说AI把鬼变成了人」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1tJU6zaEJV"
-            },
-            {
-              "label": "B站搜索 · xQc大战AI是什么梗，为什么说AI把鬼变成了人",
-              "url": "https://search.bilibili.com/all?keyword=xQc%E5%A4%A7%E6%88%98AI%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4AI%E6%8A%8A%E9%AC%BC%E5%8F%98%E6%88%90%E4%BA%86%E4%BA%BA"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1MEU6zAEAx",
-          "title": "十万梗百科：歌者看海 #火影忍者手游 #阵营赛S6 #火影主播阵营赛",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 十万个梗百科-本人 · 12月22日 16:45",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "十万梗百科：歌者看海 #火影忍者手游 #阵营赛S6 #火影主播阵营赛",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：十万梗百科：歌者看海 #火影忍者手游 #阵营赛S6 #火影主播阵营赛",
-          "usage": "在评论区接「十万梗百科：歌者看海 #火影忍者手游 #阵营赛S6 #火影主播阵营赛」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1MEU6zAEAx"
-            },
-            {
-              "label": "B站搜索 · 十万梗百科：歌者看海 #火影忍者手游 #阵营赛S6 #火影主播阵营赛",
-              "url": "https://search.bilibili.com/all?keyword=%E5%8D%81%E4%B8%87%E6%A2%97%E7%99%BE%E7%A7%91%EF%BC%9A%E6%AD%8C%E8%80%85%E7%9C%8B%E6%B5%B7%20%23%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E6%89%8B%E6%B8%B8%20%23%E9%98%B5%E8%90%A5%E8%B5%9BS6%20%23%E7%81%AB%E5%BD%B1%E4%B8%BB%E6%92%AD%E9%98%B5%E8%90%A5%E8%B5%9B"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1VTU6z6EYH",
-          "title": "梗指南:塔菲杜姆",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 星禾见闻 · 12月22日 16:24",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "梗指南:塔菲杜姆",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗指南:塔菲杜姆",
-          "usage": "在评论区接「梗指南:塔菲杜姆」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1VTU6z6EYH"
-            },
-            {
-              "label": "B站搜索 · 梗指南:塔菲杜姆",
-              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97%3A%E5%A1%94%E8%8F%B2%E6%9D%9C%E5%A7%86"
-            }
-          ]
-        },
-        {
-          "id": "bili-BV1ZpSKzsESC",
-          "title": "【梗百科】“联动吸取IP价值”是什么梗，崩铁靠联动吞并其他游戏的世界观？",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "B站 · 仙舟联盟的社区事件簿 · 12月22日 10:00",
-          "added_at": "2026-12-23T23:01:09+08:00",
-          "summary": "【梗百科】“联动吸取IP价值”是什么梗，崩铁靠联动吞并其他游戏的世界观？",
-          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【梗百科】“联动吸取IP价值”是什么梗，崩铁靠联动吞并其他游戏的世界观？",
-          "usage": "在评论区接「【梗百科】“联动吸取IP价值”是什么梗，崩铁靠联动吞并其他游戏的世界观？」，或者去看原视频的完整解释。",
-          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "B站",
-            "梗指南"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "B站 · 原视频",
-              "url": "https://www.bilibili.com/video/BV1ZpSKzsESC"
-            },
-            {
-              "label": "B站搜索 · 【梗百科】“联动吸取IP价值”是什么梗，崩铁靠联动吞并其他游戏的世界观？",
-              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91%E2%80%9C%E8%81%94%E5%8A%A8%E5%90%B8%E5%8F%96IP%E4%BB%B7%E5%80%BC%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E5%B4%A9%E9%93%81%E9%9D%A0%E8%81%94%E5%8A%A8%E5%90%9E%E5%B9%B6%E5%85%B6%E4%BB%96%E6%B8%B8%E6%88%8F%E7%9A%84%E4%B8%96%E7%95%8C%E8%A7%82%EF%BC%9F"
-            }
-          ]
-        },
-        {
           "id": "7722434500433691003",
           "title": "如何速成一位满分男教程",
           "status": "fresh",
@@ -2254,35 +2366,6 @@
             {
               "label": "林少帅解说 · 主页",
               "url": "https://www.douyin.com/user/MS4wLjABAAAAagZR9QpihbaX5u8OU4jt6PuDiSOSagk0UmyItag_3VzOV9onusJOeCMY5UGe_0VW"
-            }
-          ]
-        },
-        {
-          "id": "7721954940393901350",
-          "title": "甘肃响尾蛇来抢赛季末国标了~",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "啥都懂点 · 12月22日 10:48",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "甘肃响尾蛇来抢赛季末国标了~",
-          "origin": "来自「啥都懂点」的 72 小时新视频，原文案：甘肃响尾蛇来抢赛季末国标了~",
-          "usage": "在评论区接「甘肃响尾蛇来抢赛季末国标了~」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（啥都懂点）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "甘肃",
-            "上炕",
-            "甘肃响尾蛇"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 啥都懂点",
-              "url": "https://www.douyin.com/video/7721954940393901350"
-            },
-            {
-              "label": "啥都懂点 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAADzMtYxK_7a2IpyO91t94IjmVbyhQjaWIoTtgyCJmJYU"
             }
           ]
         },
@@ -2366,63 +2449,6 @@
             {
               "label": "原视频 · 小布偶（探索世界）",
               "url": "https://www.douyin.com/video/7722291705512977010"
-            },
-            {
-              "label": "小布偶（探索世界） · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
-            }
-          ]
-        },
-        {
-          "id": "7722054345625930227",
-          "title": "我对待不同快递的态度be like",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "小布偶（探索世界） · 12月22日 17:14",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "我对待不同快递的态度be like",
-          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：我对待不同快递的态度be like",
-          "usage": "在评论区接「我对待不同快递的态度be like」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "快递",
-            "数码产品",
-            "生活用品"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 小布偶（探索世界）",
-              "url": "https://www.douyin.com/video/7722054345625930227"
-            },
-            {
-              "label": "小布偶（探索世界） · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAZ57EdUbll9UAYdMdy9BC0srUcQ_gdOYpyG4-cB4ytEG3WIjBHJsdHngG7gI71bFx"
-            }
-          ]
-        },
-        {
-          "id": "7721917285707232410",
-          "title": "你不得不承认你正在变老的几个事实",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "小布偶（探索世界） · 12月22日 08:22",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "你不得不承认你正在变老的几个事实",
-          "origin": "来自「小布偶（探索世界）」的 72 小时新视频，原文案：你不得不承认你正在变老的几个事实",
-          "usage": "在评论区接「你不得不承认你正在变老的几个事实」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（小布偶（探索世界））的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "人开始变老的几个特征",
-            "到岁数就会知道的事"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 小布偶（探索世界）",
-              "url": "https://www.douyin.com/video/7721917285707232410"
             },
             {
               "label": "小布偶（探索世界） · 主页",
@@ -2520,66 +2546,6 @@
           ]
         },
         {
-          "id": "7722045844425329929",
-          "title": "十万个梗百科之：歌者看海",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "十万个梗百科 · 12月22日 16:41",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "十万个梗百科之：歌者看海",
-          "origin": "来自「十万个梗百科」的 72 小时新视频，原文案：十万个梗百科之：歌者看海",
-          "usage": "在评论区接「十万个梗百科之：歌者看海」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（十万个梗百科）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "火影忍者手游",
-            "阵营赛S6",
-            "火影主播阵营赛"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 十万个梗百科",
-              "url": "https://www.douyin.com/video/7722045844425329929"
-            },
-            {
-              "label": "十万个梗百科 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAkUXyHqK9wwWZmAoxz7pB-fvkJZX9SXOdVnUII6KZafM"
-            }
-          ]
-        },
-        {
-          "id": "7721974758144773391",
-          "title": "【梗百科】xQc大战AI是啥梗？",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "梗百科 · 12月22日 12:05",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "【梗百科】xQc大战AI是啥梗？ 本来的赌狗人设，现在直接摇身一变开始想要多读书了…… CV：伊闪闪 文案：大金鱼 后期：Matsukei",
-          "origin": "来自「梗百科」的 72 小时新视频，原文案：【梗百科】xQc大战AI是啥梗？ 本来的赌狗人设，现在直接摇身一变开始想要多读书了…… CV：伊闪闪 文案：大金鱼 后期：Matsukei",
-          "usage": "在评论区接「【梗百科】xQc大战AI是啥梗？」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（梗百科）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "ai",
-            "爆裂鼓手",
-            "哥布林",
-            "降世神通",
-            "astra"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 梗百科",
-              "url": "https://www.douyin.com/video/7721974758144773391"
-            },
-            {
-              "label": "梗百科 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAEQmfXdILnl5pOI3QnLx8_T1B08-HagrkucPngsJRE3KOTA8VrdU3qnDlKPVPi5qq"
-            }
-          ]
-        },
-        {
           "id": "7722487762179329295",
           "title": "一个快三高的人哪跑得过高三的人，更何况他的对手永远年轻😋",
           "status": "fresh",
@@ -2642,37 +2608,6 @@
           ]
         },
         {
-          "id": "7722150277146545427",
-          "title": "依然~依然~就是拽就是有劲~",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "梗姐姐 · 12月22日 23:26",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "依然~依然~就是拽就是有劲~",
-          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：依然~依然~就是拽就是有劲~",
-          "usage": "在评论区接「依然~依然~就是拽就是有劲~」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "桃子不淘编舞",
-            "请你抱着我抱着我什么话都别说",
-            "卡点",
-            "抖舞玩法模范生",
-            "酷姐"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 梗姐姐",
-              "url": "https://www.douyin.com/video/7722150277146545427"
-            },
-            {
-              "label": "梗姐姐 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
-            }
-          ]
-        },
-        {
           "id": "7722162875829161242",
           "title": "从打铁花到竹海飞人，江寻千真得在非遗传承得路上越走越远",
           "status": "fresh",
@@ -2696,37 +2631,6 @@
             {
               "label": "原视频 · 梗姐姐",
               "url": "https://www.douyin.com/video/7722162875829161242"
-            },
-            {
-              "label": "梗姐姐 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAARhMLBRHP-d570w9GcmOi_I6luP9gMqQco9HE-O94jnJA2ORTfzMFKt24ncmfKTYp"
-            }
-          ]
-        },
-        {
-          "id": "7722048924005010751",
-          "title": "王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "梗姐姐 · 12月22日 16:53",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……",
-          "origin": "来自「梗姐姐」的 72 小时新视频，原文案：王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……",
-          "usage": "在评论区接「王甜心竟然也是他的作品之一！ 合着是川大才子逗我们玩的吗……」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（梗姐姐）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "王甜心吃饺子",
-            "王甜心",
-            "冬至吃饺子",
-            "冬至",
-            "抽象"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 梗姐姐",
-              "url": "https://www.douyin.com/video/7722048924005010751"
             },
             {
               "label": "梗姐姐 · 主页",
@@ -2762,187 +2666,6 @@
             {
               "label": "痒痒盘梗 · 主页",
               "url": "https://www.douyin.com/user/MS4wLjABAAAAwSkiCKgX2rdadsadfvArG-wJd9BB6O6wixxR8028uwvZ31nHUZUjAiuamFIwx55J"
-            }
-          ]
-        },
-        {
-          "id": "7722044902401461530",
-          "title": "玩手机是什么梗？",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "痒痒盘梗 · 12月22日 16:38",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "玩手机是什么梗？",
-          "origin": "来自「痒痒盘梗」的 72 小时新视频，原文案：玩手机是什么梗？",
-          "usage": "在评论区接「玩手机是什么梗？」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（痒痒盘梗）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "玩手机",
-            "梗",
-            "两眼一睁就是玩手机",
-            "抽象",
-            "搞笑"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 痒痒盘梗",
-              "url": "https://www.douyin.com/video/7722044902401461530"
-            },
-            {
-              "label": "痒痒盘梗 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAwSkiCKgX2rdadsadfvArG-wJd9BB6O6wixxR8028uwvZ31nHUZUjAiuamFIwx55J"
-            }
-          ]
-        },
-        {
-          "id": "7722059945453128979",
-          "title": "会不会太有坟围感了一点啊",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗判官团 · 12月22日 17:36",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "会不会太有坟围感了一点啊",
-          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：会不会太有坟围感了一点啊",
-          "usage": "在评论区接「会不会太有坟围感了一点啊」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "大叶百合",
-            "澳洲草树",
-            "植物",
-            "冷知识",
-            "万万没想到"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗判官团",
-              "url": "https://www.douyin.com/video/7722059945453128979"
-            },
-            {
-              "label": "热梗判官团 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
-            }
-          ]
-        },
-        {
-          "id": "7722058655109041462",
-          "title": "突然有点英伦情了",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗判官团 · 12月22日 17:31",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "突然有点英伦情了",
-          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：突然有点英伦情了",
-          "usage": "在评论区接「突然有点英伦情了」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "英国",
-            "禁烟",
-            "二手烟",
-            "吸烟有害健康"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗判官团",
-              "url": "https://www.douyin.com/video/7722058655109041462"
-            },
-            {
-              "label": "热梗判官团 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
-            }
-          ]
-        },
-        {
-          "id": "7722027681113591074",
-          "title": "什么叫出门遛狗不带狗啊俊凯！",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗判官团 · 12月22日 15:31",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "什么叫出门遛狗不带狗啊俊凯！",
-          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：什么叫出门遛狗不带狗啊俊凯！",
-          "usage": "在评论区接「什么叫出门遛狗不带狗啊俊凯！」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "王俊凯",
-            "好好生活",
-            "遛狗",
-            "遛狗不带狗"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗判官团",
-              "url": "https://www.douyin.com/video/7722027681113591074"
-            },
-            {
-              "label": "热梗判官团 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
-            }
-          ]
-        },
-        {
-          "id": "7722014716213693746",
-          "title": "这下好了这下坏了干脆面要变成泡面了",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗判官团 · 12月22日 14:40",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "这下好了这下坏了干脆面要变成泡面了",
-          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：这下好了这下坏了干脆面要变成泡面了",
-          "usage": "在评论区接「这下好了这下坏了干脆面要变成泡面了」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "浣熊",
-            "小动物们能有多治愈",
-            "可爱",
-            "捣乱"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗判官团",
-              "url": "https://www.douyin.com/video/7722014716213693746"
-            },
-            {
-              "label": "热梗判官团 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
-            }
-          ]
-        },
-        {
-          "id": "7721960394356444426",
-          "title": "隔着屏幕都能感觉到被冒犯吧",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗判官团 · 12月22日 11:10",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "隔着屏幕都能感觉到被冒犯吧",
-          "origin": "来自「热梗判官团」的 72 小时新视频，原文案：隔着屏幕都能感觉到被冒犯吧",
-          "usage": "在评论区接「隔着屏幕都能感觉到被冒犯吧」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗判官团）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "rapper",
-            "追星",
-            "内耗"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗判官团",
-              "url": "https://www.douyin.com/video/7721960394356444426"
-            },
-            {
-              "label": "热梗判官团 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAiYYw82-4N4AfxXtJD28l6vametw6w067pcWjsom89o4"
             }
           ]
         },
@@ -3036,67 +2759,6 @@
           ]
         },
         {
-          "id": "7722036424920321320",
-          "title": "原来甄嬛传里的汤婆子真的有啊",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗小丸子 · 12月22日 16:05",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "原来甄嬛传里的汤婆子真的有啊",
-          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：原来甄嬛传里的汤婆子真的有啊",
-          "usage": "在评论区接「原来甄嬛传里的汤婆子真的有啊」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "冬天",
-            "保暖",
-            "万万没想到",
-            "过冬神器"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗小丸子",
-              "url": "https://www.douyin.com/video/7722036424920321320"
-            },
-            {
-              "label": "热梗小丸子 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
-            }
-          ]
-        },
-        {
-          "id": "7721974486064549147",
-          "title": "你是说气温低到把沐浴露都冻成史莱姆了？",
-          "status": "fresh",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "热梗小丸子 · 12月22日 12:04",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "你是说气温低到把沐浴露都冻成史莱姆了？",
-          "origin": "来自「热梗小丸子」的 72 小时新视频，原文案：你是说气温低到把沐浴露都冻成史莱姆了？",
-          "usage": "在评论区接「你是说气温低到把沐浴露都冻成史莱姆了？」，或者配同款视频/文案。",
-          "why": "来自你点名的同类梗源（热梗小丸子）的新梗；看原视频判断笑点，没意思就换一批。",
-          "confidence": "high",
-          "tags": [
-            "广东",
-            "降温",
-            "沐浴露",
-            "万万没想到",
-            "搞笑"
-          ],
-          "aliases": [],
-          "sources": [
-            {
-              "label": "原视频 · 热梗小丸子",
-              "url": "https://www.douyin.com/video/7721974486064549147"
-            },
-            {
-              "label": "热梗小丸子 · 主页",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAApOktDQ3aSSqFXxKzBJ-K92d_dU2TNNURStAwTXwO9FY"
-            }
-          ]
-        },
-        {
           "id": "7722473614390232681",
           "title": "当我和闺蜜展示6G网速",
           "status": "fresh",
@@ -3124,40 +2786,6 @@
             {
               "label": "静皇a（网速姐） · 主页",
               "url": "https://www.douyin.com/user/MS4wLjABAAAAqZoUCJYQPhdC5pytCTUAWbtDz-1iL_owxqnSiKhhUc4zmj1YnhPW6JgIFiK6TbEn"
-            }
-          ]
-        },
-        {
-          "id": "dongzhi-putao",
-          "title": "冬至·葡萄成熟时",
-          "status": "revived",
-          "first_seen": "2026-12-22",
-          "first_seen_text": "12月22日冬至 · 每年固定解冻",
-          "added_at": "2026-12-23T22:48:42+08:00",
-          "summary": "每年冬至“解冻”的《葡萄成熟时》：陈奕迅唱“差不多冬至，一早一晚还是有雨”，网友把它叫“电子汤圆/冬至之歌”。",
-          "origin": "每年冬至前后都会复活的固定梗：陈奕迅《葡萄成熟时》的歌词应景，被剪成陪伴、思念、年度等待主题。",
-          "usage": "冬至发朋友圈/视频配《葡萄成熟时》；评论区接“差不多冬至”。",
-          "why": "一句歌词自带季节感，到了冬至就像定时解冻的集体回忆。",
-          "confidence": "high",
-          "tags": [
-            "冬至",
-            "陈奕迅",
-            "葡萄成熟时",
-            "电子汤圆",
-            "季节回潮"
-          ],
-          "aliases": [
-            "冬至之歌",
-            "差不多冬至"
-          ],
-          "sources": [
-            {
-              "label": "抖音搜索 · 冬至 葡萄成熟时",
-              "url": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%20%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6"
-            },
-            {
-              "label": "抖音搜索 · 葡萄成熟时",
-              "url": "https://www.douyin.com/search/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6"
             }
           ]
         }
