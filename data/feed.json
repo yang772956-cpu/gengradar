@@ -1,16 +1,408 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-27T15:08:11+08:00",
-  "last_checked_at": "2026-12-27T15:08:11+08:00",
+  "updated_at": "2026-12-27T22:23:13+08:00",
+  "last_checked_at": "2026-12-27T22:23:13+08:00",
   "next_check_at": "2026-12-28T09:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-27T15:08:11+08:00",
+      "updated_at": "2026-12-27T22:23:13+08:00",
       "items": [
+        {
+          "id": "bili-BV1MP2JzNEuk",
+          "title": "！？强强？！是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 零宝懂点啥 · 12月27日 21:12",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "部分素材来源于网络，如有侵权请联系删除。本视频仅供科普与娱乐交流，适度玩梗，理性看待。",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：！？强强？！是什么梗？",
+          "usage": "在评论区接「！？强强？！是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1MP2JzNEuk"
+            },
+            {
+              "label": "B站搜索 · ！？强强？！是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%EF%BC%81%EF%BC%9F%E5%BC%BA%E5%BC%BA%EF%BC%9F%EF%BC%81%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1NT2JzAE78",
+          "title": "反正我也得了抑郁症是什么梗？让苦恼娱乐化相关争论大爆",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 精致的男孩富贵 · 12月27日 20:50",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "反正我也得了抑郁症是什么梗？让苦恼娱乐化相关争论大爆",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：反正我也得了抑郁症是什么梗？让苦恼娱乐化相关争论大爆",
+          "usage": "在评论区接「反正我也得了抑郁症是什么梗？让苦恼娱乐化相关争论大爆」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1NT2JzAE78"
+            },
+            {
+              "label": "B站搜索 · 反正我也得了抑郁症是什么梗？让苦恼娱乐化相关争论大爆",
+              "url": "https://search.bilibili.com/all?keyword=%E5%8F%8D%E6%AD%A3%E6%88%91%E4%B9%9F%E5%BE%97%E4%BA%86%E6%8A%91%E9%83%81%E7%97%87%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E8%AE%A9%E8%8B%A6%E6%81%BC%E5%A8%B1%E4%B9%90%E5%8C%96%E7%9B%B8%E5%85%B3%E4%BA%89%E8%AE%BA%E5%A4%A7%E7%88%86"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1fR2LzCES9",
+          "title": "三谋梗百科之什么是一拖二！",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 三谋梗百科 · 12月27日 19:24",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "三谋梗百科之什么是一拖二！",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：三谋梗百科之什么是一拖二！",
+          "usage": "在评论区接「三谋梗百科之什么是一拖二！」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1fR2LzCES9"
+            },
+            {
+              "label": "B站搜索 · 三谋梗百科之什么是一拖二！",
+              "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E8%B0%8B%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E4%BB%80%E4%B9%88%E6%98%AF%E4%B8%80%E6%8B%96%E4%BA%8C%EF%BC%81"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Bo2LzGE6J",
+          "title": "MO梗百科84：小超武【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · knightframeRanie · 12月27日 19:22",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "MO梗百科84：小超武【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科84：小超武【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科84：小超武【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Bo2LzGE6J"
+            },
+            {
+              "label": "B站搜索 · MO梗百科84：小超武【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9184%EF%BC%9A%E5%B0%8F%E8%B6%85%E6%AD%A6%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1pg27zpEyw",
+          "title": "【使命梗指南】132是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 奈奈多ナナト · 12月27日 18:00",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "我们大概永远都不会忘记你吧，尊哥",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【使命梗指南】132是什么梗",
+          "usage": "在评论区接「【使命梗指南】132是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1pg27zpEyw"
+            },
+            {
+              "label": "B站搜索 · 【使命梗指南】132是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E4%BD%BF%E5%91%BD%E6%A2%97%E6%8C%87%E5%8D%97%E3%80%91132%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1SASJz1Eie",
+          "title": "ai漫威伤感时代是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 老青椒 · 12月27日 18:00",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "ai漫威伤感时代是什么梗？simon康康世纪联动！喜羊羊遭商家骚扰联动，做题王和大阪到底是啥",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：ai漫威伤感时代是什么梗？simon康康世纪联动！喜羊羊遭商家骚扰联动，做题王和大阪到底是啥",
+          "usage": "在评论区接「ai漫威伤感时代是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1SASJz1Eie"
+            },
+            {
+              "label": "B站搜索 · ai漫威伤感时代是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=ai%E6%BC%AB%E5%A8%81%E4%BC%A4%E6%84%9F%E6%97%B6%E4%BB%A3%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV11bSTzgEQk",
+          "title": "修仙梗百科之为什么主角天天吃灵米，却很少见灵麦？",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 修仙梗百科 · 12月27日 17:37",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "修仙梗百科之为什么主角天天吃灵米，却很少见灵麦？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：修仙梗百科之为什么主角天天吃灵米，却很少见灵麦？",
+          "usage": "在评论区接「修仙梗百科之为什么主角天天吃灵米，却很少见灵麦？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV11bSTzgEQk"
+            },
+            {
+              "label": "B站搜索 · 修仙梗百科之为什么主角天天吃灵米，却很少见灵麦？",
+              "url": "https://search.bilibili.com/all?keyword=%E4%BF%AE%E4%BB%99%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%BB%E8%A7%92%E5%A4%A9%E5%A4%A9%E5%90%83%E7%81%B5%E7%B1%B3%EF%BC%8C%E5%8D%B4%E5%BE%88%E5%B0%91%E8%A7%81%E7%81%B5%E9%BA%A6%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1KP27z4EFJ",
+          "title": "半老徐娘是什么梗【历史梗】",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 历史梗指南 · 12月27日 17:24",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "有什么想了解的历史梗，欢迎打在评论区。\n\n*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以多方搜索~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：半老徐娘是什么梗【历史梗】",
+          "usage": "在评论区接「半老徐娘是什么梗【历史梗】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1KP27z4EFJ"
+            },
+            {
+              "label": "B站搜索 · 半老徐娘是什么梗【历史梗】",
+              "url": "https://search.bilibili.com/all?keyword=%E5%8D%8A%E8%80%81%E5%BE%90%E5%A8%98%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%E3%80%90%E5%8E%86%E5%8F%B2%E6%A2%97%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1VU2jzqEuK",
+          "title": "MO梗百科83：城管【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · knightframeRanie · 12月27日 17:18",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "MO梗百科83：城管【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科83：城管【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科83：城管【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1VU2jzqEuK"
+            },
+            {
+              "label": "B站搜索 · MO梗百科83：城管【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9183%EF%BC%9A%E5%9F%8E%E7%AE%A1%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1e12jzzETg",
+          "title": "“一拳超人克里斯...”是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 梦见云生 · 12月27日 17:06",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "“一拳超人克里斯...”是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：“一拳超人克里斯...”是什么梗？",
+          "usage": "在评论区接「“一拳超人克里斯...”是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1e12jzzETg"
+            },
+            {
+              "label": "B站搜索 · “一拳超人克里斯...”是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E2%80%9C%E4%B8%80%E6%8B%B3%E8%B6%85%E4%BA%BA%E5%85%8B%E9%87%8C%E6%96%AF...%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1vs2LzNEEz",
+          "title": "十万个梗百科：2026最佳梗排名（下）",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 十万个梗百科-本人 · 12月27日 17:02",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "十万个梗百科：2026最佳梗排名（上）#2026总结 #梗百科 #冷知识",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：十万个梗百科：2026最佳梗排名（下）",
+          "usage": "在评论区接「十万个梗百科：2026最佳梗排名（下）」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1vs2LzNEEz"
+            },
+            {
+              "label": "B站搜索 · 十万个梗百科：2026最佳梗排名（下）",
+              "url": "https://search.bilibili.com/all?keyword=%E5%8D%81%E4%B8%87%E4%B8%AA%E6%A2%97%E7%99%BE%E7%A7%91%EF%BC%9A2026%E6%9C%80%E4%BD%B3%E6%A2%97%E6%8E%92%E5%90%8D%EF%BC%88%E4%B8%8B%EF%BC%89"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1gWSEzVE73",
+          "title": "在原神中有什么梗是破了圈传播特别广泛的吗？",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 欢耍网游俱乐部 · 12月27日 17:00",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "欢耍网游俱乐部急招代代辣 单量稳定数量多 各种单子随便代代选择 要是有板板需要代代也可以看看评论区小黄车 正规备案无坑没有套路",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：在原神中有什么梗是破了圈传播特别广泛的吗？",
+          "usage": "在评论区接「在原神中有什么梗是破了圈传播特别广泛的吗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1gWSEzVE73"
+            },
+            {
+              "label": "B站搜索 · 在原神中有什么梗是破了圈传播特别广泛的吗？",
+              "url": "https://search.bilibili.com/all?keyword=%E5%9C%A8%E5%8E%9F%E7%A5%9E%E4%B8%AD%E6%9C%89%E4%BB%80%E4%B9%88%E6%A2%97%E6%98%AF%E7%A0%B4%E4%BA%86%E5%9C%88%E4%BC%A0%E6%92%AD%E7%89%B9%E5%88%AB%E5%B9%BF%E6%B3%9B%E7%9A%84%E5%90%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1gQ2jzvEpY",
+          "title": "最佳死亡音是什么梗？【梗学堂】",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 梗学堂 · 12月27日 16:52",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "素材来源于网络，侵权联系删除\n\n\n\n本视频的内容只用于梗科普，不站任何立场，若内容有错处欢迎网友指正纠错",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：最佳死亡音是什么梗？【梗学堂】",
+          "usage": "在评论区接「最佳死亡音是什么梗？【梗学堂】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1gQ2jzvEpY"
+            },
+            {
+              "label": "B站搜索 · 最佳死亡音是什么梗？【梗学堂】",
+              "url": "https://search.bilibili.com/all?keyword=%E6%9C%80%E4%BD%B3%E6%AD%BB%E4%BA%A1%E9%9F%B3%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E3%80%90%E6%A2%97%E5%AD%A6%E5%A0%82%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1X427z6EQh",
+          "title": "封面吓死本up了！B站做到了？两个杯子到底是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-27",
+          "first_seen_text": "B站 · 子休狐 · 12月27日 16:19",
+          "added_at": "2026-12-27T22:23:13+08:00",
+          "summary": "封面吓死本up了！B站做到了？两个杯子到底是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：封面吓死本up了！B站做到了？两个杯子到底是什么梗？",
+          "usage": "在评论区接「封面吓死本up了！B站做到了？两个杯子到底是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1X427z6EQh"
+            },
+            {
+              "label": "B站搜索 · 封面吓死本up了！B站做到了？两个杯子到底是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E5%B0%81%E9%9D%A2%E5%90%93%E6%AD%BB%E6%9C%ACup%E4%BA%86%EF%BC%81B%E7%AB%99%E5%81%9A%E5%88%B0%E4%BA%86%EF%BC%9F%E4%B8%A4%E4%B8%AA%E6%9D%AF%E5%AD%90%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
         {
           "id": "bili-BV1yJ25zUEc1",
           "title": "局长《女仆教育》暴雷？“教育+送女”是什么梗？",
