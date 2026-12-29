@@ -1,16 +1,212 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-29T12:54:28+08:00",
-  "last_checked_at": "2026-12-29T12:54:28+08:00",
-  "next_check_at": "2026-12-29T21:00:00+08:00",
+  "updated_at": "2026-12-29T17:43:09+08:00",
+  "last_checked_at": "2026-12-29T17:43:09+08:00",
+  "next_check_at": "2026-12-30T09:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-29T12:54:28+08:00",
+      "updated_at": "2026-12-29T17:43:09+08:00",
       "items": [
+        {
+          "id": "bili-BV1W12KzfEBx",
+          "title": "潮酷梗指南之潮酷",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 奉天旧胡子 · 12月29日 17:22",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "水一期",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：潮酷梗指南之潮酷",
+          "usage": "在评论区接「潮酷梗指南之潮酷」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1W12KzfEBx"
+            },
+            {
+              "label": "B站搜索 · 潮酷梗指南之潮酷",
+              "url": "https://search.bilibili.com/all?keyword=%E6%BD%AE%E9%85%B7%E6%A2%97%E6%8C%87%E5%8D%97%E4%B9%8B%E6%BD%AE%E9%85%B7"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1EL2KzJE6s",
+          "title": "XQC大战AI是什么梗？【梗学堂】",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 梗学堂 · 12月29日 16:53",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "素材来源于网络，侵权联系删除\n\n\n\n本视频的内容只用于梗科普，不站任何立场，若内容有错处欢迎网友指正纠错",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：XQC大战AI是什么梗？【梗学堂】",
+          "usage": "在评论区接「XQC大战AI是什么梗？【梗学堂】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1EL2KzJE6s"
+            },
+            {
+              "label": "B站搜索 · XQC大战AI是什么梗？【梗学堂】",
+              "url": "https://search.bilibili.com/all?keyword=XQC%E5%A4%A7%E6%88%98AI%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E3%80%90%E6%A2%97%E5%AD%A6%E5%A0%82%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1JV2KzDEpm",
+          "title": "印度人后空翻踩狗是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 奥斯卡大型纪录片 · 12月29日 16:34",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "印度人后空翻踩狗是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：印度人后空翻踩狗是什么梗？",
+          "usage": "在评论区接「印度人后空翻踩狗是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1JV2KzDEpm"
+            },
+            {
+              "label": "B站搜索 · 印度人后空翻踩狗是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E5%8D%B0%E5%BA%A6%E4%BA%BA%E5%90%8E%E7%A9%BA%E7%BF%BB%E8%B8%A9%E7%8B%97%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1wQ2KzRExD",
+          "title": "【足球梗指南】年度最佳同框，裁判都‌嗑美了！",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 足球梗指南 · 12月29日 16:12",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "【足球梗指南】年度最佳同框，裁判都‌嗑美了！",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【足球梗指南】年度最佳同框，裁判都‌嗑美了！",
+          "usage": "在评论区接「【足球梗指南】年度最佳同框，裁判都‌嗑美了！」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1wQ2KzRExD"
+            },
+            {
+              "label": "B站搜索 · 【足球梗指南】年度最佳同框，裁判都‌嗑美了！",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E8%B6%B3%E7%90%83%E6%A2%97%E6%8C%87%E5%8D%97%E3%80%91%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E5%90%8C%E6%A1%86%EF%BC%8C%E8%A3%81%E5%88%A4%E9%83%BD%E2%80%8C%E5%97%91%E7%BE%8E%E4%BA%86%EF%BC%81"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1M62KzAECL",
+          "title": "MO梗百科89：请输入文本【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · knightframeRanie · 12月29日 15:38",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "MO梗百科89：请输入文本【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科89：请输入文本【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科89：请输入文本【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1M62KzAECL"
+            },
+            {
+              "label": "B站搜索 · MO梗百科89：请输入文本【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9189%EF%BC%9A%E8%AF%B7%E8%BE%93%E5%85%A5%E6%96%87%E6%9C%AC%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1RP2Tz1EYG",
+          "title": "梗百科之“单方面联动”是什么梗，什么？",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 晖光三彩观测站 · 12月29日 14:30",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "梗百科之“单方面联动”是什么梗，什么？你问我这个为什么和那个那么像？这当然是单方面联动了，要不然为什么会这么像",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗百科之“单方面联动”是什么梗，什么？你问我这个为什么和那个那么像？这当然是单方面联动了，要不然为什么会这么像",
+          "usage": "在评论区接「梗百科之“单方面联动”是什么梗，什么？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1RP2Tz1EYG"
+            },
+            {
+              "label": "B站搜索 · 梗百科之“单方面联动”是什么梗，什么？",
+              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E2%80%9C%E5%8D%95%E6%96%B9%E9%9D%A2%E8%81%94%E5%8A%A8%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E4%BB%80%E4%B9%88%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Py2PzQEUu",
+          "title": "历史梗百科之摸不着头脑",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 逃逸历史 · 12月29日 13:03",
+          "added_at": "2026-12-29T17:43:09+08:00",
+          "summary": "历史梗百科之摸不着头脑",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：历史梗百科之摸不着头脑",
+          "usage": "在评论区接「历史梗百科之摸不着头脑」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Py2PzQEUu"
+            },
+            {
+              "label": "B站搜索 · 历史梗百科之摸不着头脑",
+              "url": "https://search.bilibili.com/all?keyword=%E5%8E%86%E5%8F%B2%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E6%91%B8%E4%B8%8D%E7%9D%80%E5%A4%B4%E8%84%91"
+            }
+          ]
+        },
         {
           "id": "bili-BV1FS2PzEE1B",
           "title": "替法老疼的人是什么梗",
