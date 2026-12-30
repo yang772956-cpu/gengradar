@@ -1,16 +1,72 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-30T10:32:42+08:00",
-  "last_checked_at": "2026-12-30T10:32:42+08:00",
+  "updated_at": "2026-12-30T11:56:15+08:00",
+  "last_checked_at": "2026-12-30T11:56:15+08:00",
   "next_check_at": "2026-12-30T21:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-30T10:32:42+08:00",
+      "updated_at": "2026-12-30T11:56:15+08:00",
       "items": [
+        {
+          "id": "bili-BV1ea2MzjEGC",
+          "title": "我恨龙族/法师是什么梗【影之诗梗指南】",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · Kenbbbbbb · 12月30日 11:45",
+          "added_at": "2026-12-30T11:56:15+08:00",
+          "summary": "视频内容均为个人观点，如果有错误请在评论或私信联系up进行修改。\n如果有想看的梗欢迎在评论区投稿！点赞关注转发，这是对UP的最大支持！",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：我恨龙族/法师是什么梗【影之诗梗指南】",
+          "usage": "在评论区接「我恨龙族/法师是什么梗【影之诗梗指南】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1ea2MzjEGC"
+            },
+            {
+              "label": "B站搜索 · 我恨龙族/法师是什么梗【影之诗梗指南】",
+              "url": "https://search.bilibili.com/all?keyword=%E6%88%91%E6%81%A8%E9%BE%99%E6%97%8F/%E6%B3%95%E5%B8%88%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%E3%80%90%E5%BD%B1%E4%B9%8B%E8%AF%97%E6%A2%97%E6%8C%87%E5%8D%97%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1aX2zzAEKA",
+          "title": "MO梗百科92：（  ）坐（  ）【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · knightframeRanie · 12月30日 11:17",
+          "added_at": "2026-12-30T11:56:15+08:00",
+          "summary": "MO梗百科92：（  ）坐（  ）【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科92：（  ）坐（  ）【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科92：（  ）坐（  ）【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1aX2zzAEKA"
+            },
+            {
+              "label": "B站搜索 · MO梗百科92：（  ）坐（  ）【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9192%EF%BC%9A%EF%BC%88%20%20%EF%BC%89%E5%9D%90%EF%BC%88%20%20%EF%BC%89%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
         {
           "id": "bili-BV1Ej26z2EzL",
           "title": "【梗百科】“有大的、很疯狂”是什么梗，大的永远在下一个，下一个一定更疯狂",
