@@ -1,16 +1,688 @@
 {
   "schema": 1,
   "title": "梗雷达",
-  "updated_at": "2026-12-29T18:59:30+08:00",
-  "last_checked_at": "2026-12-29T18:59:30+08:00",
-  "next_check_at": "2026-12-30T09:00:00+08:00",
+  "updated_at": "2026-12-30T10:32:42+08:00",
+  "last_checked_at": "2026-12-30T10:32:42+08:00",
+  "next_check_at": "2026-12-30T21:00:00+08:00",
   "edition": "云端 72h 鲜货池",
   "channels": [
     {
       "id": "memes",
       "name": "72h 多源鲜货",
-      "updated_at": "2026-12-29T18:59:30+08:00",
+      "updated_at": "2026-12-30T10:32:42+08:00",
       "items": [
+        {
+          "id": "bili-BV1Ej26z2EzL",
+          "title": "【梗百科】“有大的、很疯狂”是什么梗，大的永远在下一个，下一个一定更疯狂",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · 仙舟联盟的社区事件簿 · 12月30日 10:06",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "【梗百科】“有大的、很疯狂”是什么梗，大的永远在下一个，下一个一定更疯狂",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【梗百科】“有大的、很疯狂”是什么梗，大的永远在下一个，下一个一定更疯狂",
+          "usage": "在评论区接「【梗百科】“有大的、很疯狂”是什么梗，大的永远在下一个，下一个一定更疯狂」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Ej26z2EzL"
+            },
+            {
+              "label": "B站搜索 · 【梗百科】“有大的、很疯狂”是什么梗，大的永远在下一个，下一个一定更疯狂",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91%E2%80%9C%E6%9C%89%E5%A4%A7%E7%9A%84%E3%80%81%E5%BE%88%E7%96%AF%E7%8B%82%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E5%A4%A7%E7%9A%84%E6%B0%B8%E8%BF%9C%E5%9C%A8%E4%B8%8B%E4%B8%80%E4%B8%AA%EF%BC%8C%E4%B8%8B%E4%B8%80%E4%B8%AA%E4%B8%80%E5%AE%9A%E6%9B%B4%E7%96%AF%E7%8B%82"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV14g2gzuEh2",
+          "title": "肌肉朵拉是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · 零宝懂点啥 · 12月30日 10:00",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "部分素材来源于网络，如有侵权请联系删除。本视频仅供科普与娱乐交流，适度玩梗，理性看待。",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：肌肉朵拉是什么梗？",
+          "usage": "在评论区接「肌肉朵拉是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV14g2gzuEh2"
+            },
+            {
+              "label": "B站搜索 · 肌肉朵拉是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E8%82%8C%E8%82%89%E6%9C%B5%E6%8B%89%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1NU26zREHb",
+          "title": "键政梗百科：十二分钟速通伊朗",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · Luminous_晨光 · 12月30日 08:43",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "仅描述来龙去脉，无不良引导",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：键政梗百科：十二分钟速通伊朗",
+          "usage": "在评论区接「键政梗百科：十二分钟速通伊朗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1NU26zREHb"
+            },
+            {
+              "label": "B站搜索 · 键政梗百科：十二分钟速通伊朗",
+              "url": "https://search.bilibili.com/all?keyword=%E9%94%AE%E6%94%BF%E6%A2%97%E7%99%BE%E7%A7%91%EF%BC%9A%E5%8D%81%E4%BA%8C%E5%88%86%E9%92%9F%E9%80%9F%E9%80%9A%E4%BC%8A%E6%9C%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1AU26zRECn",
+          "title": "【白给梗科普】第4步跳错了是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · 糖叁菌 · 12月30日 08:38",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以观看原出处以及更多方面~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【白给梗科普】第4步跳错了是什么梗？",
+          "usage": "在评论区接「【白给梗科普】第4步跳错了是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1AU26zRECn"
+            },
+            {
+              "label": "B站搜索 · 【白给梗科普】第4步跳错了是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%99%BD%E7%BB%99%E6%A2%97%E7%A7%91%E6%99%AE%E3%80%91%E7%AC%AC4%E6%AD%A5%E8%B7%B3%E9%94%99%E4%BA%86%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Dj2rzvEAi",
+          "title": "【白给梗科普】替法老疼的人是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · baigei梗科普 · 12月30日 08:13",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以观看原出处以及更多方面~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【白给梗科普】替法老疼的人是什么梗？",
+          "usage": "在评论区接「【白给梗科普】替法老疼的人是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Dj2rzvEAi"
+            },
+            {
+              "label": "B站搜索 · 【白给梗科普】替法老疼的人是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%99%BD%E7%BB%99%E6%A2%97%E7%A7%91%E6%99%AE%E3%80%91%E6%9B%BF%E6%B3%95%E8%80%81%E7%96%BC%E7%9A%84%E4%BA%BA%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1xg2gzuEEk",
+          "title": "鸿茅药酒事件因何而起，为何谭秦东医生会被逮捕",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · 银白笙 · 12月30日 07:21",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "鸿茅药酒事件因何而起，为何谭秦东医生会被逮捕",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：鸿茅药酒事件因何而起，为何谭秦东医生会被逮捕",
+          "usage": "在评论区接「鸿茅药酒事件因何而起，为何谭秦东医生会被逮捕」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1xg2gzuEEk"
+            },
+            {
+              "label": "B站搜索 · 鸿茅药酒事件因何而起，为何谭秦东医生会被逮捕",
+              "url": "https://search.bilibili.com/all?keyword=%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E5%9B%A0%E4%BD%95%E8%80%8C%E8%B5%B7%EF%BC%8C%E4%B8%BA%E4%BD%95%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8C%BB%E7%94%9F%E4%BC%9A%E8%A2%AB%E9%80%AE%E6%8D%95"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1bP2gzVENG",
+          "title": "圣德纳梗指南 Ep2",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · 南京SAERDNA · 12月30日 01:30",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "【南京圣德纳咖啡】 SaerdnaCoffeeClub：南京市 秦淮区 小板巷 \n微博：@SAERDNA/@SaerdnaCoffee \n订阅号：SaerdnaCoffee \n商业合作请联系：SaerdnaCoffee@Foxmail.com（注明来意）",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：圣德纳梗指南 Ep2",
+          "usage": "在评论区接「圣德纳梗指南 Ep2」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1bP2gzVENG"
+            },
+            {
+              "label": "B站搜索 · 圣德纳梗指南 Ep2",
+              "url": "https://search.bilibili.com/all?keyword=%E5%9C%A3%E5%BE%B7%E7%BA%B3%E6%A2%97%E6%8C%87%E5%8D%97%20Ep2"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1zs2gzfEkk",
+          "title": "懂你意思是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-30",
+          "first_seen_text": "B站 · 零宝懂点啥 · 12月30日 00:24",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "部分素材来源于网络，如有侵权请联系删除。本视频仅供科普与娱乐交流，适度玩梗，理性看待。",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：懂你意思是什么梗？",
+          "usage": "在评论区接「懂你意思是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1zs2gzfEkk"
+            },
+            {
+              "label": "B站搜索 · 懂你意思是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E6%87%82%E4%BD%A0%E6%84%8F%E6%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Hn2gzaEYx",
+          "title": "A畜是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 零宝懂点啥 · 12月29日 23:35",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "部分素材来源于网络，如有侵权请联系删除。本视频仅供科普与娱乐交流，适度玩梗，理性看待。",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：A畜是什么梗？",
+          "usage": "在评论区接「A畜是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Hn2gzaEYx"
+            },
+            {
+              "label": "B站搜索 · A畜是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=A%E7%95%9C%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1kJ2gzAEzP",
+          "title": "重试是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 谷鸽1 · 12月29日 23:23",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "谁想的在吃心面加剧情",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：重试是什么梗",
+          "usage": "在评论区接「重试是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1kJ2gzAEzP"
+            },
+            {
+              "label": "B站搜索 · 重试是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E9%87%8D%E8%AF%95%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1yX2gz6Ez6",
+          "title": "文王一字狂是什么梗，一周涨粉六百万为何塌房",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 银白笙 · 12月29日 23:15",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "文王一字狂是什么梗，一周涨粉六百万为何塌房",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：文王一字狂是什么梗，一周涨粉六百万为何塌房",
+          "usage": "在评论区接「文王一字狂是什么梗，一周涨粉六百万为何塌房」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1yX2gz6Ez6"
+            },
+            {
+              "label": "B站搜索 · 文王一字狂是什么梗，一周涨粉六百万为何塌房",
+              "url": "https://search.bilibili.com/all?keyword=%E6%96%87%E7%8E%8B%E4%B8%80%E5%AD%97%E7%8B%82%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%8C%E4%B8%80%E5%91%A8%E6%B6%A8%E7%B2%89%E5%85%AD%E7%99%BE%E4%B8%87%E4%B8%BA%E4%BD%95%E5%A1%8C%E6%88%BF"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1TS2gzkEV6",
+          "title": "【终末地】“佩丽卡0元购”是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 二游梗百科 · 12月29日 23:05",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "【终末地】“佩丽卡0元购”是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【终末地】“佩丽卡0元购”是什么梗？",
+          "usage": "在评论区接「【终末地】“佩丽卡0元购”是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1TS2gzkEV6"
+            },
+            {
+              "label": "B站搜索 · 【终末地】“佩丽卡0元购”是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%BB%88%E6%9C%AB%E5%9C%B0%E3%80%91%E2%80%9C%E4%BD%A9%E4%B8%BD%E5%8D%A10%E5%85%83%E8%B4%AD%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Hf2gziEU9",
+          "title": "梗百科之“皮肤零元购”是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 325学习指南 · 12月29日 22:58",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "我从08年就开始在等小庄的皮肤了",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗百科之“皮肤零元购”是什么梗",
+          "usage": "在评论区接「梗百科之“皮肤零元购”是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Hf2gziEU9"
+            },
+            {
+              "label": "B站搜索 · 梗百科之“皮肤零元购”是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91%E4%B9%8B%E2%80%9C%E7%9A%AE%E8%82%A4%E9%9B%B6%E5%85%83%E8%B4%AD%E2%80%9D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Vi2gzHE7K",
+          "title": "这是个好事啊",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · b無關風月d · 12月29日 22:40",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "这是个好事啊",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：这是个好事啊",
+          "usage": "在评论区接「这是个好事啊」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Vi2gzHE7K"
+            },
+            {
+              "label": "B站搜索 · 这是个好事啊",
+              "url": "https://search.bilibili.com/all?keyword=%E8%BF%99%E6%98%AF%E4%B8%AA%E5%A5%BD%E4%BA%8B%E5%95%8A"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1b12gzLECf",
+          "title": "MO梗百科91：科洛尼亚厕翼（WC）【心灵终结梗百科】",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · knightframeRanie · 12月29日 22:29",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "MO梗百科91：科洛尼亚厕翼（WC）【心灵终结梗百科】",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：MO梗百科91：科洛尼亚厕翼（WC）【心灵终结梗百科】",
+          "usage": "在评论区接「MO梗百科91：科洛尼亚厕翼（WC）【心灵终结梗百科】」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1b12gzLECf"
+            },
+            {
+              "label": "B站搜索 · MO梗百科91：科洛尼亚厕翼（WC）【心灵终结梗百科】",
+              "url": "https://search.bilibili.com/all?keyword=MO%E6%A2%97%E7%99%BE%E7%A7%9191%EF%BC%9A%E7%A7%91%E6%B4%9B%E5%B0%BC%E4%BA%9A%E5%8E%95%E7%BF%BC%EF%BC%88WC%EF%BC%89%E3%80%90%E5%BF%83%E7%81%B5%E7%BB%88%E7%BB%93%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1sT2MzYEV5",
+          "title": "果冻小子是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 墨镜来啦 · 12月29日 21:52",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "果冻小子是什么梗",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：果冻小子是什么梗",
+          "usage": "在评论区接「果冻小子是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1sT2MzYEV5"
+            },
+            {
+              "label": "B站搜索 · 果冻小子是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E6%9E%9C%E5%86%BB%E5%B0%8F%E5%AD%90%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1jx2MznEE3",
+          "title": "【游戏热梗】庄方宜冠军皮肤是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 耍梗两年半 · 12月29日 20:59",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "【游戏热梗】庄方宜冠军皮肤是什么梗",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【游戏热梗】庄方宜冠军皮肤是什么梗",
+          "usage": "在评论区接「【游戏热梗】庄方宜冠军皮肤是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1jx2MznEE3"
+            },
+            {
+              "label": "B站搜索 · 【游戏热梗】庄方宜冠军皮肤是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%B8%B8%E6%88%8F%E7%83%AD%E6%A2%97%E3%80%91%E5%BA%84%E6%96%B9%E5%AE%9C%E5%86%A0%E5%86%9B%E7%9A%AE%E8%82%A4%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV17n2Mz9EkN",
+          "title": "【Langx】教练笨鱼夸赞大狼隐世修所保安玩得像橙卡 yuko：狼叔 自己琢磨吧是什么梗…",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 可以狗的头号粉丝 · 12月29日 20:54",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "节目效果仅供娱乐！",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【Langx】教练笨鱼夸赞大狼隐世修所保安玩得像橙卡 yuko：狼叔 自己琢磨吧是什么梗？",
+          "usage": "在评论区接「【Langx】教练笨鱼夸赞大狼隐世修所保安玩得像橙卡 yuko：狼叔 自己琢磨吧是什么梗…」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV17n2Mz9EkN"
+            },
+            {
+              "label": "B站搜索 · 【Langx】教练笨鱼夸赞大狼隐世修所保安玩得像橙卡 yuko：狼叔 自己琢磨吧是什么梗…",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90Langx%E3%80%91%E6%95%99%E7%BB%83%E7%AC%A8%E9%B1%BC%E5%A4%B8%E8%B5%9E%E5%A4%A7%E7%8B%BC%E9%9A%90%E4%B8%96%E4%BF%AE%E6%89%80%E4%BF%9D%E5%AE%89%E7%8E%A9%E5%BE%97%E5%83%8F%E6%A9%99%E5%8D%A1%20yuko%EF%BC%9A%E7%8B%BC%E5%8F%94%20%E8%87%AA%E5%B7%B1%E7%90%A2%E7%A3%A8%E5%90%A7%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%E2%80%A6"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV19a2MzjEwo",
+          "title": "【白给梗科普】65年暖男是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · baigei梗科普 · 12月29日 20:41",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "*本视频仅作为了解该梗的辅助，不能仅靠该视频作为对该梗的全面了解，真正深入了解可以观看原出处以及更多方面~",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【白给梗科普】65年暖男是什么梗？",
+          "usage": "在评论区接「【白给梗科普】65年暖男是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV19a2MzjEwo"
+            },
+            {
+              "label": "B站搜索 · 【白给梗科普】65年暖男是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%99%BD%E7%BB%99%E6%A2%97%E7%A7%91%E6%99%AE%E3%80%9165%E5%B9%B4%E6%9A%96%E7%94%B7%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1pG2MzFEP8",
+          "title": "梗指南之米津玄师虚晃一招",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 影视具风Timi · 12月29日 20:30",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "梗指南之米津玄师虚晃一招",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：梗指南之米津玄师虚晃一招",
+          "usage": "在评论区接「梗指南之米津玄师虚晃一招」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1pG2MzFEP8"
+            },
+            {
+              "label": "B站搜索 · 梗指南之米津玄师虚晃一招",
+              "url": "https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97%E4%B9%8B%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%88%E8%99%9A%E6%99%83%E4%B8%80%E6%8B%9B"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1nj2Mz4EEx",
+          "title": "替法老疼的人是什么梗？",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 江湖百晓生呀 · 12月29日 20:03",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "替法老疼的人是什么梗？",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：替法老疼的人是什么梗？",
+          "usage": "在评论区接「替法老疼的人是什么梗？」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1nj2Mz4EEx"
+            },
+            {
+              "label": "B站搜索 · 替法老疼的人是什么梗？",
+              "url": "https://search.bilibili.com/all?keyword=%E6%9B%BF%E6%B3%95%E8%80%81%E7%96%BC%E7%9A%84%E4%BA%BA%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1Ec2uz4EdU",
+          "title": "【深度】猎杀清单丨消失的up主，梗百科与网络黑产矩阵",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 孙工普拉斯 · 12月29日 19:30",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "好久不见，一期时隔两年半的视频更新——\n【深度】猎杀清单|消失的up主，梗百科与网络黑产矩阵。\n\n爪牙在身上，陷阱犹可制。\n爪牙在胸中，剑戟无所畏。\n人言畏猛虎，谁是撩头弊。\n只见古来心，奸雄暗相噬。\n\n从今年10月至今的诸多怪事，在这里都可以找到答案。",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【深度】猎杀清单丨消失的up主，梗百科与网络黑产矩阵",
+          "usage": "在评论区接「【深度】猎杀清单丨消失的up主，梗百科与网络黑产矩阵」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1Ec2uz4EdU"
+            },
+            {
+              "label": "B站搜索 · 【深度】猎杀清单丨消失的up主，梗百科与网络黑产矩阵",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E6%B7%B1%E5%BA%A6%E3%80%91%E7%8C%8E%E6%9D%80%E6%B8%85%E5%8D%95%E4%B8%A8%E6%B6%88%E5%A4%B1%E7%9A%84up%E4%B8%BB%EF%BC%8C%E6%A2%97%E7%99%BE%E7%A7%91%E4%B8%8E%E7%BD%91%E7%BB%9C%E9%BB%91%E4%BA%A7%E7%9F%A9%E9%98%B5"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV1PQ2MzYE77",
+          "title": "【热门梗百科】龙场悟道是什么梗",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 卡斯巴尔代啃 · 12月29日 19:27",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "【热门梗百科】龙场悟道是什么梗",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：【热门梗百科】龙场悟道是什么梗",
+          "usage": "在评论区接「【热门梗百科】龙场悟道是什么梗」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV1PQ2MzYE77"
+            },
+            {
+              "label": "B站搜索 · 【热门梗百科】龙场悟道是什么梗",
+              "url": "https://search.bilibili.com/all?keyword=%E3%80%90%E7%83%AD%E9%97%A8%E6%A2%97%E7%99%BE%E7%A7%91%E3%80%91%E9%BE%99%E5%9C%BA%E6%82%9F%E9%81%93%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97"
+            }
+          ]
+        },
+        {
+          "id": "bili-BV13B2MzGEbs",
+          "title": "洛天依梗百科 EP.36｜「阿绫又从军」是什么梗？乐正绫的便当为什么吃到飞起",
+          "status": "fresh",
+          "first_seen": "2026-12-29",
+          "first_seen_text": "B站 · 洛天依梗百科 · 12月29日 19:18",
+          "added_at": "2026-12-30T10:32:42+08:00",
+          "summary": "评论区问「阿绫又从军是什么梗」。2012 年乐正绫形象公布，但声库到 2015 年 7 月 17 日才发售——这三年里她只有人设没有声音。同人曲为了让她出场又不能唱，就安排她从军远征、领便当。本期讲清这个「阿绫日常从军、天依日常守寡」的老梗。\n\n视频为二创非官方内容，语音为 AI 合成，画面素材已在画面内标注来源。\n\n／／ 本视频为「洛天依梗百科」粉丝二创，",
+          "origin": "B站「梗指南 / 是什么梗」近期视频，原标题：洛天依梗百科 EP.36｜「阿绫又从军」是什么梗？乐正绫的便当为什么吃到飞起",
+          "usage": "在评论区接「洛天依梗百科 EP.36｜「阿绫又从军」是什么梗？乐正绫的便当为什么吃到飞起」，或者去看原视频的完整解释。",
+          "why": "来自 B 站的 72 小时内梗指南视频；先看原片判断笑点，没意思就换一批。",
+          "confidence": "high",
+          "tags": [
+            "B站",
+            "梗指南"
+          ],
+          "aliases": [],
+          "sources": [
+            {
+              "label": "B站 · 原视频",
+              "url": "https://www.bilibili.com/video/BV13B2MzGEbs"
+            },
+            {
+              "label": "B站搜索 · 洛天依梗百科 EP.36｜「阿绫又从军」是什么梗？乐正绫的便当为什么吃到飞起",
+              "url": "https://search.bilibili.com/all?keyword=%E6%B4%9B%E5%A4%A9%E4%BE%9D%E6%A2%97%E7%99%BE%E7%A7%91%20EP.36%EF%BD%9C%E3%80%8C%E9%98%BF%E7%BB%AB%E5%8F%88%E4%BB%8E%E5%86%9B%E3%80%8D%E6%98%AF%E4%BB%80%E4%B9%88%E6%A2%97%EF%BC%9F%E4%B9%90%E6%AD%A3%E7%BB%AB%E7%9A%84%E4%BE%BF%E5%BD%93%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%83%E5%88%B0%E9%A3%9E%E8%B5%B7"
+            }
+          ]
+        },
         {
           "id": "bili-BV1ny2FzKE9B",
           "title": "RDJ是什么梗？【网梗指南】",
